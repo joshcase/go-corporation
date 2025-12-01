@@ -1,0 +1,58 @@
+<div class="form-container">
+	<h1>Make an order</h1>
+	<form id="submit-order" method="POST" action="/orders">
+		<h2>Name</h2>
+		<input name="name" type="text">
+		<h2>Email</h2>
+		<input name="email" type="text">
+		<h2 style="margin-top: 10px;">Ingredients</h2>
+		<div class="checkbox-container">
+			<input name="ham" type="checkbox">
+			<p>Ham?</p>
+		</div>
+		<div class="checkbox-container">
+			<input name="cheese" type="checkbox">
+			<p>Cheese?</p>
+		</div>
+		<div class="checkbox-container">
+			<input name="pineapple" type="checkbox">
+			<p>Pineapple?</p>
+		</div>
+		<div class="checkbox-container">
+			<input name="salami" type="checkbox">
+			<p>Salami?</p>
+		</div>
+		<button type="submit" style="margin-left: 80%;">Submit</button>
+	</form>
+</div>
+
+<style>
+	html {
+		background-color: rgb(240, 240, 240);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+	.form-container {
+		margin-top: 40px;
+		width: 300px;
+		background-color: rgb(255, 255, 255);
+		border-radius: 8px;
+		padding: 20px;
+	}
+	h2 {
+		font-size: 18px;
+		font-weight: 400;
+		margin: 0px 0px 0px 0px;
+	}
+	.checkbox-container {
+		display: flex;
+		flex-direction: row;
+		justify-content: start;
+		align-items: center;
+		p {
+			margin: 0px;
+		}
+
+	}
+</style>

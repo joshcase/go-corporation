@@ -1,0 +1,6042 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"Cons",
+				"ConsoleEmailService"
+			],
+			[
+				"Service",
+				"ServiceContainer"
+			],
+			[
+				"Console",
+				"ConsoleEmailService"
+			],
+			[
+				"Serv",
+				"ServiceContainer"
+			],
+			[
+				"gen",
+				"general_practice"
+			],
+			[
+				"g",
+				"general_medicine"
+			],
+			[
+				"re",
+				"resident_specialties"
+			],
+			[
+				"p",
+				"plastic_surgery"
+			],
+			[
+				"submit",
+				"submit_job_preferences"
+			],
+			[
+				"Aw",
+				"AwaitingCandidateConfirmation"
+			],
+			[
+				"f",
+				"facebook_click_id?"
+			],
+			[
+				"fa",
+				"facebook_click_id"
+			],
+			[
+				"Signup",
+				"SignupTestWebRequest"
+			],
+			[
+				"client",
+				"client_user_agent"
+			],
+			[
+				"set",
+				"set_date_of_request"
+			],
+			[
+				"meta",
+				"meta_conversions"
+			],
+			[
+				"UserI",
+				"UserIntentions"
+			],
+			[
+				"MetaC",
+				"MetaConversionsAPIInterface"
+			],
+			[
+				"clie",
+				"client_user_agent"
+			],
+			[
+				"e",
+				"event_name"
+			],
+			[
+				"MetaCon",
+				"MetaConversionsService"
+			],
+			[
+				"MetacOn",
+				"MetaConversionsAPIInterface"
+			],
+			[
+				"MetaConv",
+				"MetaConversionsService"
+			],
+			[
+				"SendMeta",
+				"SendMetaConversionEventResponse"
+			],
+			[
+				"META",
+				"META_CONVERSIONS_API_ACCESS_TOKEN"
+			],
+			[
+				"ge",
+				"general_medicine"
+			],
+			[
+				"write",
+				"writeSync"
+			],
+			[
+				"date",
+				"date_of_birth"
+			],
+			[
+				"spec",
+				"specialties"
+			],
+			[
+				"candidate",
+				"candidate_specialties"
+			],
+			[
+				"update_no",
+				"update_user_notes"
+			],
+			[
+				"Cre",
+				"CredentialFlagStatus"
+			],
+			[
+				"plans-to",
+				"plans-to-move-sort"
+			],
+			[
+				"view_in",
+				"view_inbound_candidates"
+			],
+			[
+				"upda",
+				"update_intentions"
+			],
+			[
+				"in",
+				"intentions"
+			],
+			[
+				"wer",
+				"where_field_equals"
+			],
+			[
+				"view_all_",
+				"view_all_candidates"
+			],
+			[
+				"te",
+				"text_message"
+			],
+			[
+				"h",
+				"hospital_id"
+			],
+			[
+				"wh",
+				"where_field_greater_than"
+			],
+			[
+				"calc",
+				"calculate_revenue_section_for_kpi_report"
+			],
+			[
+				"d",
+				"date_created"
+			],
+			[
+				"UserIn",
+				"UserIntentions"
+			],
+			[
+				"int",
+				"intentions"
+			],
+			[
+				"period",
+				"period_start"
+			],
+			[
+				"whe",
+				"where_field_equals"
+			],
+			[
+				"analy",
+				"analysed_orders"
+			],
+			[
+				"spe",
+				"specialty_analysis"
+			],
+			[
+				"R",
+				"resident"
+			],
+			[
+				"cre",
+				"credential_status"
+			],
+			[
+				"execute",
+				"execute_all_campaigns_in_queue"
+			],
+			[
+				"credential",
+				"credential_status"
+			],
+			[
+				"view_place",
+				"view_placement_application"
+			],
+			[
+				"TesthT",
+				"TestHttpResponse"
+			],
+			[
+				"get",
+				"get_message"
+			],
+			[
+				"fin",
+				"find_by_id"
+			],
+			[
+				"pluck",
+				"pluck-enquiries-modal"
+			],
+			[
+				"se",
+				"sent_to"
+			],
+			[
+				"red",
+				"redirect_with_error"
+			],
+			[
+				"Campa",
+				"CampaignType"
+			],
+			[
+				"find",
+				"find_by_id"
+			],
+			[
+				"where",
+				"where_field_equals"
+			],
+			[
+				"presne",
+				"presentation_date"
+			],
+			[
+				"present",
+				"presentations_to_tas"
+			],
+			[
+				"pa",
+				"pay_period"
+			],
+			[
+				"sta",
+				"start_date"
+			],
+			[
+				"hos",
+				"hospital_name"
+			],
+			[
+				"tas_h",
+				"tas_hospital_ids"
+			],
+			[
+				"wher",
+				"where_field_less_than"
+			],
+			[
+				"moc",
+				"mockClear"
+			],
+			[
+				"em",
+				"email_tracking"
+			],
+			[
+				"TestH",
+				"TestHttpResponse"
+			],
+			[
+				"enquir",
+				"enquiry_id"
+			],
+			[
+				"mock",
+				"mockClear"
+			],
+			[
+				"toHave",
+				"toHaveBeenCalled"
+			],
+			[
+				"become",
+				"become_work_ready"
+			],
+			[
+				"cr",
+				"credential_status"
+			],
+			[
+				"UserCre",
+				"UserCredentialStatus"
+			],
+			[
+				"pr",
+				"preferred_name"
+			],
+			[
+				"Corr",
+				"CorrespondenceEventType"
+			],
+			[
+				"Usercre",
+				"UserCredentialStatus"
+			],
+			[
+				"become_",
+				"become_work_ready"
+			],
+			[
+				"AdminMes",
+				"AdminMessageService"
+			],
+			[
+				"view_admin",
+				"view_admin_task"
+			],
+			[
+				"TestHT",
+				"TestHttpResponse"
+			],
+			[
+				"ReviewCand",
+				"ReviewCandidateProfileAfterChoosingLocumIntentTaskWebController"
+			],
+			[
+				"ReviewCandidate",
+				"ReviewCandidateProfileAfterChoosingLocumIntentTaskWebController"
+			],
+			[
+				"crea",
+				"create_candidate"
+			],
+			[
+				"TestHttpRe",
+				"TestHttpResponse"
+			],
+			[
+				"create_task_to_review_cand",
+				"create_task_to_review_candidate_profile_after_choosing_locum_intent"
+			],
+			[
+				"ReviewC",
+				"ReviewCandidateProfileAfterChoosingLocumIntent"
+			],
+			[
+				"AdminT",
+				"AdminTaskType"
+			],
+			[
+				"ReviewCa",
+				"ReviewCandidateProfileAfterChoosingLocumIntent"
+			],
+			[
+				"LOC",
+				"LOCUM_LINK"
+			],
+			[
+				"r",
+				"resident"
+			],
+			[
+				"st",
+				"start_date"
+			],
+			[
+				"date_p",
+				"date_presented_to_employer?"
+			],
+			[
+				"pay",
+				"pay_period"
+			],
+			[
+				"create_campaign_to_expi",
+				"create_campaign_to_expire_working_with_children_check"
+			],
+			[
+				"work",
+				"working_with_children_check_record"
+			],
+			[
+				"cand",
+				"candidate_view"
+			],
+			[
+				"expire_",
+				"expire_working_with_children_check"
+			],
+			[
+				"FileUplad",
+				"FileUploadRecordState"
+			],
+			[
+				"fi",
+				"find_by_id"
+			],
+			[
+				"da",
+				"date_next_action_is_due?"
+			],
+			[
+				"Exp",
+				"ExpireWorkingWithChildrenCheck"
+			],
+			[
+				"create_campaign_to_expire",
+				"create_campaign_to_expire_working_with_children_check"
+			],
+			[
+				"FileUp",
+				"FileUploadRecord"
+			],
+			[
+				"view_candida",
+				"view_candidate_documents"
+			],
+			[
+				"set_",
+				"set_date_of_request"
+			],
+			[
+				"FileU",
+				"FileUploadRecord"
+			],
+			[
+				"align-",
+				"align-items"
+			],
+			[
+				"continue",
+				"continue_link"
+			],
+			[
+				"Refere",
+				"ReferenceCheckStatus"
+			],
+			[
+				"wage_peri",
+				"wage_period_attribute_meets_critera"
+			],
+			[
+				"min",
+				"minimum_references"
+			],
+			[
+				"WorkPlace",
+				"WorkplacePolicyLookup"
+			],
+			[
+				"Qualify",
+				"QualifyPlacementApplicationTestWebRequest"
+			],
+			[
+				"ri",
+				"redirect_with_error"
+			],
+			[
+				"Placemen",
+				"PlacementApplication"
+			],
+			[
+				"QualifyP",
+				"QualifyPlacementTestRequestData"
+			],
+			[
+				"ViewPlacement",
+				"ViewPlacementApplicationTestWebRequest"
+			],
+			[
+				"Place",
+				"PlacementStatus"
+			],
+			[
+				"setup_place",
+				"setup_placement_that_is_qualified"
+			],
+			[
+				"view_placement",
+				"view_placement_application"
+			],
+			[
+				"ViewJob",
+				"ViewJobApplicationTestWebRequest"
+			],
+			[
+				"Placement",
+				"PlacementStatus"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "src/main.ts",
+			"settings":
+			{
+				"buffer_size": 412,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					7,
+					1,
+					"paste",
+					null,
+					"AQAAAAAAAAAAAAAA2gAAAAAAAAAdAAAAY29uc29sZS5sb2coYEhlbGxvIHdvcmxkIDJgKTs",
+					"AQAAAAAAAAABAAAAHQAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					11,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					13,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAACMAAAAAAAAAJAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIwAAAAAAAAAjAAAAAAAAAP///////+9/"
+				],
+				[
+					15,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAADoAAAAAAAAAOwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOgAAAAAAAAA6AAAAAAAAAAAAAAAAgHFA"
+				],
+				[
+					17,
+					1,
+					"insert",
+					{
+						"characters": "\n\n"
+					},
+					"AgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGZA"
+				],
+				[
+					19,
+					1,
+					"insert",
+					{
+						"characters": "import"
+					},
+					"BgAAAAEAAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAADAAAAAAAAAAAAAAADAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAABQAAAAAAAAAAAAAABQAAAAAAAAAGAAAAAAAAAAAAAAAGAAAAAAAAAAcAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					20,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAAcAAAAAAAAACAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					21,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAAAgAAAAAAAAACgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACAAAAAAAAAAIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					22,
+					1,
+					"insert",
+					{
+						"characters": " ex"
+					},
+					"AwAAAAkAAAAAAAAACgAAAAAAAAAAAAAACgAAAAAAAAALAAAAAAAAAAAAAAALAAAAAAAAAAwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACQAAAAAAAAAJAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					23,
+					1,
+					"insert",
+					{
+						"characters": "xp"
+					},
+					"AgAAAAwAAAAAAAAADQAAAAAAAAAAAAAADQAAAAAAAAAOAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					24,
+					2,
+					"left_delete",
+					null,
+					"AgAAAA0AAAAAAAAADQAAAAAAAAABAAAAcAwAAAAAAAAADAAAAAAAAAABAAAAeA",
+					"AQAAAAAAAAABAAAADgAAAAAAAAAOAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					25,
+					1,
+					"insert_snippet",
+					{
+						"contents": "[$0]"
+					},
+					"AQAAAAwAAAAAAAAADgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					26,
+					1,
+					"insert",
+					{
+						"characters": "res"
+					},
+					"AwAAAA0AAAAAAAAADgAAAAAAAAAAAAAADgAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAABAAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADQAAAAAAAAANAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					27,
+					3,
+					"left_delete",
+					null,
+					"AwAAAA8AAAAAAAAADwAAAAAAAAABAAAAcw4AAAAAAAAADgAAAAAAAAABAAAAZQ0AAAAAAAAADQAAAAAAAAABAAAAcg",
+					"AQAAAAAAAAABAAAAEAAAAAAAAAAQAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					28,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Delete Left Right.sublime-macro"
+					},
+					"AgAAAAwAAAAAAAAADAAAAAAAAAABAAAAWwwAAAAAAAAADAAAAAAAAAABAAAAXQ",
+					"AQAAAAAAAAABAAAADQAAAAAAAAANAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					29,
+					1,
+					"insert",
+					{
+						"characters": "press"
+					},
+					"BQAAAAwAAAAAAAAADQAAAAAAAAAAAAAADQAAAAAAAAAOAAAAAAAAAAAAAAAOAAAAAAAAAA8AAAAAAAAAAAAAAA8AAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAARAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					30,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAABEAAAAAAAAAEgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEQAAAAAAAAARAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					32,
+					1,
+					"insert",
+					{
+						"characters": " from"
+					},
+					"BQAAABMAAAAAAAAAFAAAAAAAAAAAAAAAFAAAAAAAAAAVAAAAAAAAAAAAAAAVAAAAAAAAABYAAAAAAAAAAAAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEwAAAAAAAAATAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					33,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAABgAAAAAAAAAGQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					34,
+					1,
+					"insert_snippet",
+					{
+						"contents": "'$0'"
+					},
+					"AQAAABkAAAAAAAAAGwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGQAAAAAAAAAZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					35,
+					1,
+					"insert",
+					{
+						"characters": "express"
+					},
+					"BwAAABoAAAAAAAAAGwAAAAAAAAAAAAAAGwAAAAAAAAAcAAAAAAAAAAAAAAAcAAAAAAAAAB0AAAAAAAAAAAAAAB0AAAAAAAAAHgAAAAAAAAAAAAAAHgAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAIQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGgAAAAAAAAAaAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					37,
+					1,
+					"insert",
+					{
+						"characters": "l;"
+					},
+					"AgAAACIAAAAAAAAAIwAAAAAAAAAAAAAAIwAAAAAAAAAkAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIgAAAAAAAAAiAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					38,
+					2,
+					"left_delete",
+					null,
+					"AgAAACMAAAAAAAAAIwAAAAAAAAABAAAAOyIAAAAAAAAAIgAAAAAAAAABAAAAbA",
+					"AQAAAAAAAAABAAAAJAAAAAAAAAAkAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					39,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAACIAAAAAAAAAIwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIgAAAAAAAAAiAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					42,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Delete to Hard BOL.sublime-macro"
+					},
+					"AQAAACUAAAAAAAAAJQAAAAAAAAAjAAAAY29uc3QgZXhwcmVzcyA9IHJlcXVpcmUoJ2V4cHJlc3MnKTs",
+					"AQAAAAAAAAABAAAASAAAAAAAAABIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					43,
+					1,
+					"left_delete",
+					null,
+					"AQAAACQAAAAAAAAAJAAAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAJQAAAAAAAAAlAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					48,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAE0AAAAAAAAATgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAATQAAAAAAAABNAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					55,
+					1,
+					"insert",
+					{
+						"characters": ","
+					},
+					"AQAAABEAAAAAAAAAEgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEQAAAAAAAAARAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					56,
+					1,
+					"insert",
+					{
+						"characters": " Requesrt,"
+					},
+					"CgAAABIAAAAAAAAAEwAAAAAAAAAAAAAAEwAAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAAABUAAAAAAAAAAAAAABUAAAAAAAAAFgAAAAAAAAAAAAAAFgAAAAAAAAAXAAAAAAAAAAAAAAAXAAAAAAAAABgAAAAAAAAAAAAAABgAAAAAAAAAGQAAAAAAAAAAAAAAGQAAAAAAAAAaAAAAAAAAAAAAAAAaAAAAAAAAABsAAAAAAAAAAAAAABsAAAAAAAAAHAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEgAAAAAAAAASAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					57,
+					3,
+					"left_delete",
+					null,
+					"AwAAABsAAAAAAAAAGwAAAAAAAAABAAAALBoAAAAAAAAAGgAAAAAAAAABAAAAdBkAAAAAAAAAGQAAAAAAAAABAAAAcg",
+					"AQAAAAAAAAABAAAAHAAAAAAAAAAcAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					58,
+					1,
+					"insert",
+					{
+						"characters": "t,"
+					},
+					"AgAAABkAAAAAAAAAGgAAAAAAAAAAAAAAGgAAAAAAAAAbAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGQAAAAAAAAAZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					59,
+					1,
+					"insert",
+					{
+						"characters": " Response"
+					},
+					"CQAAABsAAAAAAAAAHAAAAAAAAAAAAAAAHAAAAAAAAAAdAAAAAAAAAAAAAAAdAAAAAAAAAB4AAAAAAAAAAAAAAB4AAAAAAAAAHwAAAAAAAAAAAAAAHwAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAACEAAAAAAAAAAAAAACEAAAAAAAAAIgAAAAAAAAAAAAAAIgAAAAAAAAAjAAAAAAAAAAAAAAAjAAAAAAAAACQAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGwAAAAAAAAAbAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					67,
+					1,
+					"insert",
+					{
+						"characters": "uest"
+					},
+					"BAAAAHQAAAAAAAAAdQAAAAAAAAAAAAAAdQAAAAAAAAB2AAAAAAAAAAAAAAB2AAAAAAAAAHcAAAAAAAAAAAAAAHcAAAAAAAAAeAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAdAAAAAAAAAB0AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					69,
+					1,
+					"insert",
+					{
+						"characters": "ponse:"
+					},
+					"BgAAAH0AAAAAAAAAfgAAAAAAAAAAAAAAfgAAAAAAAAB/AAAAAAAAAAAAAAB/AAAAAAAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAgQAAAAAAAAAAAAAAgQAAAAAAAACCAAAAAAAAAAAAAACCAAAAAAAAAIMAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAfQAAAAAAAAB9AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					70,
+					1,
+					"insert",
+					{
+						"characters": " Response"
+					},
+					"CQAAAIMAAAAAAAAAhAAAAAAAAAAAAAAAhAAAAAAAAACFAAAAAAAAAAAAAACFAAAAAAAAAIYAAAAAAAAAAAAAAIYAAAAAAAAAhwAAAAAAAAAAAAAAhwAAAAAAAACIAAAAAAAAAAAAAACIAAAAAAAAAIkAAAAAAAAAAAAAAIkAAAAAAAAAigAAAAAAAAAAAAAAigAAAAAAAACLAAAAAAAAAAAAAACLAAAAAAAAAIwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAgwAAAAAAAACDAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					75,
+					1,
+					"insert",
+					{
+						"characters": ":"
+					},
+					"AQAAAHgAAAAAAAAAeQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					76,
+					1,
+					"insert",
+					{
+						"characters": " Res"
+					},
+					"BAAAAHkAAAAAAAAAegAAAAAAAAAAAAAAegAAAAAAAAB7AAAAAAAAAAAAAAB7AAAAAAAAAHwAAAAAAAAAAAAAAHwAAAAAAAAAfQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAeQAAAAAAAAB5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					77,
+					1,
+					"left_delete",
+					null,
+					"AQAAAHwAAAAAAAAAfAAAAAAAAAABAAAAcw",
+					"AQAAAAAAAAABAAAAfQAAAAAAAAB9AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					78,
+					1,
+					"insert",
+					{
+						"characters": "quest"
+					},
+					"BQAAAHwAAAAAAAAAfQAAAAAAAAAAAAAAfQAAAAAAAAB+AAAAAAAAAAAAAAB+AAAAAAAAAH8AAAAAAAAAAAAAAH8AAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAACBAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAfAAAAAAAAAB8AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					83,
+					1,
+					"insert",
+					{
+						"characters": "ponse"
+					},
+					"BQAAAKEAAAAAAAAAogAAAAAAAAAAAAAAogAAAAAAAACjAAAAAAAAAAAAAACjAAAAAAAAAKQAAAAAAAAAAAAAAKQAAAAAAAAApQAAAAAAAAAAAAAApQAAAAAAAACmAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAoQAAAAAAAAChAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					89,
+					2,
+					"left_delete",
+					null,
+					"AgAAAJ0AAAAAAAAAnQAAAAAAAAABAAAAIJwAAAAAAAAAnAAAAAAAAAABAAAAIA",
+					"AQAAAAAAAAABAAAAngAAAAAAAACeAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					90,
+					1,
+					"insert",
+					{
+						"characters": "\t"
+					},
+					"AQAAAJwAAAAAAAAAnQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAnAAAAAAAAACcAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					92,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAALoAAAAAAAAAuwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAugAAAAAAAAC6AAAAAAAAAP///////+9/"
+				],
+				[
+					94,
+					1,
+					"left_delete",
+					null,
+					"AQAAALgAAAAAAAAAuAAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAuQAAAAAAAAC5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					95,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAALgAAAAAAAAAuQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuAAAAAAAAAC4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					97,
+					1,
+					"left_delete",
+					null,
+					"AQAAAKsAAAAAAAAAqwAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAArAAAAAAAAACsAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					98,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAAKsAAAAAAAAArAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAqwAAAAAAAACrAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					103,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAA8BAAAAAAAAEAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADwEAAAAAAAAPAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					116,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAoAAAAAAAAACgAAAAAAAAAJAAAAZXhwcmVzcywg",
+					"AQAAAAAAAAABAAAAEwAAAAAAAAAKAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					120,
+					1,
+					"insert",
+					{
+						"characters": "*"
+					},
+					"AQAAAAgAAAAAAAAACQAAAAAAAAAVAAAAeyBSZXF1ZXN0LCBSZXNwb25zZSB9",
+					"AQAAAAAAAAABAAAAHQAAAAAAAAAIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					121,
+					1,
+					"insert",
+					{
+						"characters": " a"
+					},
+					"AgAAAAkAAAAAAAAACgAAAAAAAAAAAAAACgAAAAAAAAALAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACQAAAAAAAAAJAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					122,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAoAAAAAAAAACgAAAAAAAAABAAAAYQ",
+					"AQAAAAAAAAABAAAACwAAAAAAAAALAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					123,
+					1,
+					"insert",
+					{
+						"characters": "s"
+					},
+					"AQAAAAoAAAAAAAAACwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACgAAAAAAAAAKAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					124,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAoAAAAAAAAACgAAAAAAAAABAAAAcw",
+					"AQAAAAAAAAABAAAACwAAAAAAAAALAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					125,
+					1,
+					"insert",
+					{
+						"characters": "as"
+					},
+					"AgAAAAoAAAAAAAAACwAAAAAAAAAAAAAACwAAAAAAAAAMAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACgAAAAAAAAAKAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					126,
+					1,
+					"insert",
+					{
+						"characters": " express"
+					},
+					"CAAAAAwAAAAAAAAADQAAAAAAAAAAAAAADQAAAAAAAAAOAAAAAAAAAAAAAAAOAAAAAAAAAA8AAAAAAAAAAAAAAA8AAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAARAAAAAAAAAAAAAAARAAAAAAAAABIAAAAAAAAAAAAAABIAAAAAAAAAEwAAAAAAAAAAAAAAEwAAAAAAAAAUAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					138,
+					1,
+					"insert",
+					{
+						"characters": "\\"
+					},
+					"AQAAAHsAAAAAAAAAfAAAAAAAAAAIAAAAUmVzcG9uc2U",
+					"AQAAAAAAAAABAAAAewAAAAAAAACDAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					139,
+					3,
+					"left_delete",
+					null,
+					"AwAAAHsAAAAAAAAAewAAAAAAAAABAAAAXHoAAAAAAAAAegAAAAAAAAABAAAAIHkAAAAAAAAAeQAAAAAAAAABAAAAOg",
+					"AQAAAAAAAAABAAAAfAAAAAAAAAB8AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					146,
+					3,
+					"left_delete",
+					null,
+					"AwAAAGgAAAAAAAAAaAAAAAAAAAAHAAAAUmVxdWVzdGcAAAAAAAAAZwAAAAAAAAABAAAAIGYAAAAAAAAAZgAAAAAAAAABAAAAOg",
+					"AQAAAAAAAAABAAAAaAAAAAAAAABvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					157,
+					1,
+					"insert",
+					{
+						"characters": "return"
+					},
+					"BgAAAHgAAAAAAAAAeQAAAAAAAAAAAAAAeQAAAAAAAAB6AAAAAAAAAAAAAAB6AAAAAAAAAHsAAAAAAAAAAAAAAHsAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAAB9AAAAAAAAAAAAAAB9AAAAAAAAAH4AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					158,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAH4AAAAAAAAAfwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAfgAAAAAAAAB+AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					160,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "_request",
+								"range":
+								{
+									"end":
+									{
+										"character": 21,
+										"line": 6
+									},
+									"start":
+									{
+										"character": 14,
+										"line": 6
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 162
+					},
+					"AQAAAF8AAAAAAAAAZwAAAAAAAAAHAAAAcmVxdWVzdA",
+					"AQAAAAAAAAABAAAAfwAAAAAAAAB/AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					163,
+					1,
+					"insert",
+					{
+						"characters": "\n\n"
+					},
+					"AgAAAKEAAAAAAAAAogAAAAAAAAAAAAAAogAAAAAAAACjAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAoQAAAAAAAAChAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					164,
+					2,
+					"left_delete",
+					null,
+					"AgAAAKIAAAAAAAAAogAAAAAAAAABAAAACqEAAAAAAAAAoQAAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAowAAAAAAAACjAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					171,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAKEAAAAAAAAAogAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAoQAAAAAAAAChAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					178,
+					2,
+					"left_delete",
+					null,
+					"AgAAAL4AAAAAAAAAvgAAAAAAAAABAAAAIL0AAAAAAAAAvQAAAAAAAAABAAAAIA",
+					"AQAAAAAAAAABAAAAvwAAAAAAAAC/AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					179,
+					1,
+					"insert",
+					{
+						"characters": "\t"
+					},
+					"AQAAAL0AAAAAAAAAvgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAvQAAAAAAAAC9AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					181,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAPYAAAAAAAAA9wAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA9gAAAAAAAAD2AAAAAAAAAAAAAAAAAEBA"
+				],
+				[
+					199,
+					1,
+					"cut",
+					null,
+					"AQAAAFEAAAAAAAAAUQAAAAAAAABRAAAAYXBwLmdldCgnLycsIChfcmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKCXJldHVybiByZXNwb25zZS5zZW5kKGBIZWxsbyBXb3JsZCFgKTsKfSk7",
+					"AQAAAAAAAAABAAAAogAAAAAAAABRAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					204,
+					2,
+					"left_delete",
+					null,
+					"AgAAAFEAAAAAAAAAUQAAAAAAAAABAAAAClAAAAAAAAAAUAAAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAUgAAAAAAAABSAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					211,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Delete to Hard BOL.sublime-macro"
+					},
+					"AQAAAAEAAAAAAAAAAQAAAAAAAAAjAAAAaW1wb3J0ICogYXMgZXhwcmVzcyBmcm9tICdleHByZXNzJzs",
+					"AQAAAAAAAAABAAAAJAAAAAAAAAAkAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					212,
+					1,
+					"insert",
+					{
+						"characters": "import"
+					},
+					"BgAAAAEAAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAADAAAAAAAAAAAAAAADAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAABQAAAAAAAAAAAAAABQAAAAAAAAAGAAAAAAAAAAAAAAAGAAAAAAAAAAcAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					213,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAAcAAAAAAAAACAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					214,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAAAgAAAAAAAAACgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACAAAAAAAAAAIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					215,
+					1,
+					"insert",
+					{
+						"characters": " app"
+					},
+					"BAAAAAkAAAAAAAAACgAAAAAAAAAAAAAACgAAAAAAAAALAAAAAAAAAAAAAAALAAAAAAAAAAwAAAAAAAAAAAAAAAwAAAAAAAAADQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACQAAAAAAAAAJAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					216,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAA0AAAAAAAAADgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADQAAAAAAAAANAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					217,
+					1,
+					"copilot_accept_completion",
+					null,
+					"AgAAAAEAAAAAAAAAAQAAAAAAAAAOAAAAaW1wb3J0IHsgYXBwIH0BAAAAAAAAAB0AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADgAAAAAAAAAOAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					221,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Delete to Hard BOL.sublime-macro"
+					},
+					"AQAAAB8AAAAAAAAAHwAAAAAAAAAWAAAAY29uc3QgYXBwID0gZXhwcmVzcygpOw",
+					"AQAAAAAAAAABAAAANQAAAAAAAAA1AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					222,
+					1,
+					"left_delete",
+					null,
+					"AQAAAB4AAAAAAAAAHgAAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAHwAAAAAAAAAfAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					265,
+					1,
+					"paste",
+					null,
+					"AQAAAB8AAAAAAAAARQAAAAAAAAASAAAAY29uc3QgcG9ydCA9IDMwMDA7",
+					"AQAAAAAAAAABAAAAMQAAAAAAAAAfAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					276,
+					1,
+					"paste",
+					null,
+					"AQAAAFIAAAAAAAAAVgAAAAAAAAAEAAAAcG9ydA",
+					"AQAAAAAAAAABAAAAUgAAAAAAAABWAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					281,
+					1,
+					"paste",
+					null,
+					"AQAAAI4AAAAAAAAAkgAAAAAAAAAEAAAAcG9ydA",
+					"AQAAAAAAAAABAAAAjgAAAAAAAACSAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					304,
+					1,
+					"insert",
+					{
+						"characters": "build_app"
+					},
+					"CQAAAAoAAAAAAAAACwAAAAAAAAADAAAAYXBwCwAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAAA0AAAAAAAAAAAAAAA0AAAAAAAAADgAAAAAAAAAAAAAADgAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAEQAAAAAAAAAAAAAAEQAAAAAAAAASAAAAAAAAAAAAAAASAAAAAAAAABMAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACgAAAAAAAAANAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					307,
+					1,
+					"left_delete",
+					null,
+					"AQAAAB4AAAAAAAAAHgAAAAAAAAABAAAAYQ",
+					"AQAAAAAAAAABAAAAHwAAAAAAAAAfAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					308,
+					1,
+					"insert",
+					{
+						"characters": "core/Ap"
+					},
+					"BwAAAB4AAAAAAAAAHwAAAAAAAAAAAAAAHwAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAACEAAAAAAAAAAAAAACEAAAAAAAAAIgAAAAAAAAAAAAAAIgAAAAAAAAAjAAAAAAAAAAAAAAAjAAAAAAAAACQAAAAAAAAAAAAAACQAAAAAAAAAJQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAHgAAAAAAAAAeAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					309,
+					1,
+					"left_delete",
+					null,
+					"AQAAACQAAAAAAAAAJAAAAAAAAAABAAAAcA",
+					"AQAAAAAAAAABAAAAJQAAAAAAAAAlAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					318,
+					1,
+					"insert",
+					{
+						"characters": "\n\n"
+					},
+					"AgAAACkAAAAAAAAAKgAAAAAAAAAAAAAAKgAAAAAAAAArAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAKQAAAAAAAAApAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					320,
+					1,
+					"insert",
+					{
+						"characters": "const"
+					},
+					"BQAAACoAAAAAAAAAKwAAAAAAAAAAAAAAKwAAAAAAAAAsAAAAAAAAAAAAAAAsAAAAAAAAAC0AAAAAAAAAAAAAAC0AAAAAAAAALgAAAAAAAAAAAAAALgAAAAAAAAAvAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAKgAAAAAAAAAqAAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					321,
+					1,
+					"insert",
+					{
+						"characters": " services"
+					},
+					"CQAAAC8AAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAxAAAAAAAAAAAAAAAxAAAAAAAAADIAAAAAAAAAAAAAADIAAAAAAAAAMwAAAAAAAAAAAAAAMwAAAAAAAAA0AAAAAAAAAAAAAAA0AAAAAAAAADUAAAAAAAAAAAAAADUAAAAAAAAANgAAAAAAAAAAAAAANgAAAAAAAAA3AAAAAAAAAAAAAAA3AAAAAAAAADgAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					322,
+					1,
+					"insert",
+					{
+						"characters": " ="
+					},
+					"AgAAADgAAAAAAAAAOQAAAAAAAAAAAAAAOQAAAAAAAAA6AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOAAAAAAAAAA4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					323,
+					1,
+					"insert",
+					{
+						"characters": " new"
+					},
+					"BAAAADoAAAAAAAAAOwAAAAAAAAAAAAAAOwAAAAAAAAA8AAAAAAAAAAAAAAA8AAAAAAAAAD0AAAAAAAAAAAAAAD0AAAAAAAAAPgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOgAAAAAAAAA6AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					324,
+					1,
+					"insert",
+					{
+						"characters": " Service"
+					},
+					"CAAAAD4AAAAAAAAAPwAAAAAAAAAAAAAAPwAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAEEAAAAAAAAAAAAAAEEAAAAAAAAAQgAAAAAAAAAAAAAAQgAAAAAAAABDAAAAAAAAAAAAAABDAAAAAAAAAEQAAAAAAAAAAAAAAEQAAAAAAAAARQAAAAAAAAAAAAAARQAAAAAAAABGAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPgAAAAAAAAA+AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					326,
+					1,
+					"insert_completion",
+					{
+						"completion": "lsp_select_completion {\"index\":1046,\"session_name\":\"LSP-typescript\"}",
+						"format": "command",
+						"keep_prefix": false,
+						"must_insert": false,
+						"trigger": "ServiceContainer"
+					},
+					"AgAAAD8AAAAAAAAAPwAAAAAAAAAHAAAAU2VydmljZT8AAAAAAAAATwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAARgAAAAAAAABGAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					327,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { ServiceContainer } from './core/ServiceContainer';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": null
+					},
+					"AQAAACkAAAAAAAAAZQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAATwAAAAAAAABPAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					328,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAIsAAAAAAAAAjQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAiwAAAAAAAACLAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					331,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAAIwAAAAAAAAAjgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAjAAAAAAAAACMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					333,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAI8AAAAAAAAAkAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAjwAAAAAAAACPAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					335,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line in Braces.sublime-macro"
+					},
+					"AwAAAI0AAAAAAAAAjgAAAAAAAAAAAAAAjgAAAAAAAACPAAAAAAAAAAAAAACOAAAAAAAAAI8AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAjQAAAAAAAACNAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					336,
+					1,
+					"insert",
+					{
+						"characters": "email;"
+					},
+					"BgAAAI8AAAAAAAAAkAAAAAAAAAAAAAAAkAAAAAAAAACRAAAAAAAAAAAAAACRAAAAAAAAAJIAAAAAAAAAAAAAAJIAAAAAAAAAkwAAAAAAAAAAAAAAkwAAAAAAAACUAAAAAAAAAAAAAACUAAAAAAAAAJUAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAjwAAAAAAAACPAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					337,
+					1,
+					"left_delete",
+					null,
+					"AQAAAJQAAAAAAAAAlAAAAAAAAAABAAAAOw",
+					"AQAAAAAAAAABAAAAlQAAAAAAAACVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					338,
+					1,
+					"insert",
+					{
+						"characters": ":"
+					},
+					"AQAAAJQAAAAAAAAAlQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAlAAAAAAAAACUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					339,
+					1,
+					"insert",
+					{
+						"characters": " new"
+					},
+					"BAAAAJUAAAAAAAAAlgAAAAAAAAAAAAAAlgAAAAAAAACXAAAAAAAAAAAAAACXAAAAAAAAAJgAAAAAAAAAAAAAAJgAAAAAAAAAmQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAlQAAAAAAAACVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					340,
+					1,
+					"insert",
+					{
+						"characters": " Cons"
+					},
+					"BQAAAJkAAAAAAAAAmgAAAAAAAAAAAAAAmgAAAAAAAACbAAAAAAAAAAAAAACbAAAAAAAAAJwAAAAAAAAAAAAAAJwAAAAAAAAAnQAAAAAAAAAAAAAAnQAAAAAAAACeAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAmQAAAAAAAACZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					342,
+					1,
+					"insert_completion",
+					{
+						"completion": "lsp_select_completion {\"index\":1037,\"session_name\":\"LSP-typescript\"}",
+						"format": "command",
+						"keep_prefix": true,
+						"must_insert": false,
+						"query_change_id":
+						[
+							215,
+							340,
+							3
+						],
+						"trigger": "ConsoleEmailService"
+					},
+					"BAAAAJ0AAAAAAAAAnQAAAAAAAAABAAAAc5wAAAAAAAAAnAAAAAAAAAABAAAAbpoAAAAAAAAAmgAAAAAAAAACAAAAQ2+aAAAAAAAAAK0AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAngAAAAAAAACeAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					343,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { ConsoleEmailService } from './services/email/ConsoleEmailService';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": null
+					},
+					"AQAAAGUAAAAAAAAAsQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAArQAAAAAAAACtAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					344,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAPkAAAAAAAAA+wAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA+QAAAAAAAAD5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					346,
+					1,
+					"insert",
+					{
+						"characters": "m"
+					},
+					"AQAAAPsAAAAAAAAA/AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA+wAAAAAAAAD7AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					347,
+					1,
+					"left_delete",
+					null,
+					"AQAAAPsAAAAAAAAA+wAAAAAAAAABAAAAbQ",
+					"AQAAAAAAAAABAAAA/AAAAAAAAAD8AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					348,
+					1,
+					"insert",
+					{
+						"characters": ","
+					},
+					"AQAAAPsAAAAAAAAA/AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA+wAAAAAAAAD7AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					354,
+					1,
+					"insert",
+					{
+						"characters": "\n\nconst"
+					},
+					"BwAAAAABAAAAAAAAAQEAAAAAAAAAAAAAAQEAAAAAAAACAQAAAAAAAAAAAAACAQAAAAAAAAMBAAAAAAAAAAAAAAMBAAAAAAAABAEAAAAAAAAAAAAABAEAAAAAAAAFAQAAAAAAAAAAAAAFAQAAAAAAAAYBAAAAAAAAAAAAAAYBAAAAAAAABwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAEAAAAAAAAAAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					355,
+					1,
+					"insert",
+					{
+						"characters": " app"
+					},
+					"BAAAAAcBAAAAAAAACAEAAAAAAAAAAAAACAEAAAAAAAAJAQAAAAAAAAAAAAAJAQAAAAAAAAoBAAAAAAAAAAAAAAoBAAAAAAAACwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABwEAAAAAAAAHAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					356,
+					1,
+					"insert",
+					{
+						"characters": " ="
+					},
+					"AgAAAAsBAAAAAAAADAEAAAAAAAAAAAAADAEAAAAAAAANAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACwEAAAAAAAALAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					357,
+					1,
+					"insert",
+					{
+						"characters": " build_app"
+					},
+					"CgAAAA0BAAAAAAAADgEAAAAAAAAAAAAADgEAAAAAAAAPAQAAAAAAAAAAAAAPAQAAAAAAABABAAAAAAAAAAAAABABAAAAAAAAEQEAAAAAAAAAAAAAEQEAAAAAAAASAQAAAAAAAAAAAAASAQAAAAAAABMBAAAAAAAAAAAAABMBAAAAAAAAFAEAAAAAAAAAAAAAFAEAAAAAAAAVAQAAAAAAAAAAAAAVAQAAAAAAABYBAAAAAAAAAAAAABYBAAAAAAAAFwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADQEAAAAAAAANAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					358,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAABcBAAAAAAAAGQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFwEAAAAAAAAXAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					359,
+					1,
+					"insert",
+					{
+						"characters": "services"
+					},
+					"CAAAABgBAAAAAAAAGQEAAAAAAAAAAAAAGQEAAAAAAAAaAQAAAAAAAAAAAAAaAQAAAAAAABsBAAAAAAAAAAAAABsBAAAAAAAAHAEAAAAAAAAAAAAAHAEAAAAAAAAdAQAAAAAAAAAAAAAdAQAAAAAAAB4BAAAAAAAAAAAAAB4BAAAAAAAAHwEAAAAAAAAAAAAAHwEAAAAAAAAgAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGAEAAAAAAAAYAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					361,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAACEBAAAAAAAAIgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					363,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAABAAAAAAAAAAEAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAAQEAAAAAAAABAQAAAAAAAAAAAAAAAHBA"
+				],
+				[
+					369,
+					1,
+					"cut",
+					null,
+					"AQAAADABAAAAAAAAMAEAAAAAAAAYAAAAcHJvY2Vzcy5lbnYuUE9SVCB8fCAzMDAw",
+					"AQAAAAAAAAABAAAASAEAAAAAAAAwAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					380,
+					1,
+					"insert",
+					{
+						"characters": "port"
+					},
+					"BAAAACkBAAAAAAAAKgEAAAAAAAAEAAAAUE9SVCoBAAAAAAAAKwEAAAAAAAAAAAAAKwEAAAAAAAAsAQAAAAAAAAAAAAAsAQAAAAAAAC0BAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAKQEAAAAAAAAtAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					382,
+					1,
+					"paste",
+					null,
+					"AQAAADABAAAAAAAASAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMAEAAAAAAAAwAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					396,
+					1,
+					"paste",
+					null,
+					"AQAAAFYBAAAAAAAAWgEAAAAAAAAEAAAAUE9SVA",
+					"AQAAAAAAAAABAAAAVgEAAAAAAABaAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					401,
+					1,
+					"paste",
+					null,
+					"AQAAAJIBAAAAAAAAlgEAAAAAAAAEAAAAUE9SVA",
+					"AQAAAAAAAAABAAAAkgEAAAAAAACWAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					404,
+					1,
+					"left_delete",
+					null,
+					"AQAAAEkBAAAAAAAASQEAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAASgEAAAAAAABKAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					406,
+					1,
+					"left_delete",
+					null,
+					"AQAAACEBAAAAAAAAIQEAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAIgEAAAAAAAAiAQAAAAAAAAAAAAAAAHNA"
+				],
+				[
+					410,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { build_app } from './core/App';\nimport { ServiceContainer } from './core/ServiceContainer';\nimport { ConsoleEmailService } from './services/email/ConsoleEmailService';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 1
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 4
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 325
+					},
+					"AwAAAGUAAAAAAAAAZQAAAAAAAABMAAAAaW1wb3J0IHsgQ29uc29sZUVtYWlsU2VydmljZSB9IGZyb20gJy4vc2VydmljZXMvZW1haWwvQ29uc29sZUVtYWlsU2VydmljZSc7CikAAAAAAAAAKQAAAAAAAAA8AAAAaW1wb3J0IHsgU2VydmljZUNvbnRhaW5lciB9IGZyb20gJy4vY29yZS9TZXJ2aWNlQ29udGFpbmVyJzsKAQAAAAAAAACxAAAAAAAAACgAAABpbXBvcnQgeyBidWlsZF9hcHAgfSBmcm9tICcuL2NvcmUvQXBwJzsK",
+					"AQAAAAAAAAABAAAAnAEAAAAAAACcAQAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "test/features/make_order.test.ts",
+			"settings":
+			{
+				"buffer_size": 504,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					1,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					3,
+					1,
+					"insert",
+					{
+						"characters": "todo"
+					},
+					"BAAAAAEAAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAADAAAAAAAAAAAAAAADAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAABQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					4,
+					1,
+					"expand_snippet",
+					null,
+					"AgAAAAEAAAAAAAAAAQAAAAAAAAAEAAAAdG9kbwEAAAAAAAAAEwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABQAAAAAAAAAFAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					11,
+					2,
+					"left_delete",
+					null,
+					"AgAAAAYAAAAAAAAABgAAAAAAAAAEAAAAdG9kbwUAAAAAAAAABQAAAAAAAAABAAAALg",
+					"AQAAAAAAAAABAAAABgAAAAAAAAAKAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					14,
+					3,
+					"left_delete",
+					null,
+					"AwAAAAoAAAAAAAAACgAAAAAAAAABAAAAcwkAAAAAAAAACQAAAAAAAAABAAAAaQgAAAAAAAAACAAAAAAAAAABAAAAaA",
+					"AQAAAAAAAAABAAAACwAAAAAAAAALAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					15,
+					1,
+					"insert",
+					{
+						"characters": "1"
+					},
+					"AQAAAAgAAAAAAAAACQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACAAAAAAAAAAIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					16,
+					2,
+					"left_delete",
+					null,
+					"AgAAAAgAAAAAAAAACAAAAAAAAAABAAAAMQcAAAAAAAAABwAAAAAAAAABAAAAdA",
+					"AQAAAAAAAAABAAAACQAAAAAAAAAJAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					17,
+					1,
+					"insert",
+					{
+						"characters": "1+1"
+					},
+					"AwAAAAcAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAJAAAAAAAAAAAAAAAJAAAAAAAAAAoAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					19,
+					1,
+					"insert",
+					{
+						"characters": ","
+					},
+					"AQAAAAsAAAAAAAAADAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACwAAAAAAAAALAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					20,
+					1,
+					"insert",
+					{
+						"characters": " asymnc"
+					},
+					"BwAAAAwAAAAAAAAADQAAAAAAAAAAAAAADQAAAAAAAAAOAAAAAAAAAAAAAAAOAAAAAAAAAA8AAAAAAAAAAAAAAA8AAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAARAAAAAAAAAAAAAAARAAAAAAAAABIAAAAAAAAAAAAAABIAAAAAAAAAEwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					21,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAABMAAAAAAAAAFAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEwAAAAAAAAATAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					23,
+					1,
+					"insert",
+					{
+						"characters": "_"
+					},
+					"AQAAABUAAAAAAAAAFgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFQAAAAAAAAAVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					24,
+					6,
+					"left_delete",
+					null,
+					"BgAAABUAAAAAAAAAFQAAAAAAAAABAAAAXxQAAAAAAAAAFAAAAAAAAAABAAAAKRMAAAAAAAAAEwAAAAAAAAABAAAAIBIAAAAAAAAAEgAAAAAAAAABAAAAYxEAAAAAAAAAEQAAAAAAAAABAAAAbhAAAAAAAAAAEAAAAAAAAAABAAAAbQ",
+					"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					25,
+					1,
+					"insert",
+					{
+						"characters": "nc"
+					},
+					"AgAAABAAAAAAAAAAEQAAAAAAAAAAAAAAEQAAAAAAAAASAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEAAAAAAAAAAQAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					26,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAABIAAAAAAAAAEwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEgAAAAAAAAASAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					27,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAABMAAAAAAAAAFQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEwAAAAAAAAATAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					29,
+					1,
+					"insert",
+					{
+						"characters": "_"
+					},
+					"AQAAABUAAAAAAAAAFgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFQAAAAAAAAAVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					30,
+					1,
+					"insert",
+					{
+						"characters": " ="
+					},
+					"AgAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					31,
+					3,
+					"left_delete",
+					null,
+					"AwAAABcAAAAAAAAAFwAAAAAAAAABAAAAPRYAAAAAAAAAFgAAAAAAAAABAAAAIBUAAAAAAAAAFQAAAAAAAAABAAAAXw",
+					"AQAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					32,
+					1,
+					"insert",
+					{
+						"characters": " =>"
+					},
+					"AwAAABUAAAAAAAAAFgAAAAAAAAAAAAAAFgAAAAAAAAAXAAAAAAAAAAAAAAAXAAAAAAAAABgAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFQAAAAAAAAAVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					33,
+					1,
+					"insert",
+					{
+						"characters": " {})"
+					},
+					"BAAAABgAAAAAAAAAGQAAAAAAAAAAAAAAGQAAAAAAAAAaAAAAAAAAAAAAAAAaAAAAAAAAABsAAAAAAAAAAAAAABsAAAAAAAAAHAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					35,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line in Braces.sublime-macro"
+					},
+					"AwAAABoAAAAAAAAAGwAAAAAAAAAAAAAAGwAAAAAAAAAcAAAAAAAAAAAAAAAbAAAAAAAAABwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGgAAAAAAAAAaAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					36,
+					1,
+					"insert",
+					{
+						"characters": "expect"
+					},
+					"BgAAABwAAAAAAAAAHQAAAAAAAAAAAAAAHQAAAAAAAAAeAAAAAAAAAAAAAAAeAAAAAAAAAB8AAAAAAAAAAAAAAB8AAAAAAAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAhAAAAAAAAAAAAAAAhAAAAAAAAACIAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAHAAAAAAAAAAcAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					37,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAACIAAAAAAAAAJAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIgAAAAAAAAAiAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					38,
+					1,
+					"insert",
+					{
+						"characters": "1+1"
+					},
+					"AwAAACMAAAAAAAAAJAAAAAAAAAAAAAAAJAAAAAAAAAAlAAAAAAAAAAAAAAAlAAAAAAAAACYAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIwAAAAAAAAAjAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					40,
+					1,
+					"insert",
+					{
+						"characters": ".to"
+					},
+					"AwAAACYAAAAAAAAAJwAAAAAAAAABAAAAKScAAAAAAAAAKAAAAAAAAAAAAAAAKAAAAAAAAAApAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAJgAAAAAAAAAnAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					41,
+					3,
+					"left_delete",
+					null,
+					"AwAAACgAAAAAAAAAKAAAAAAAAAABAAAAbycAAAAAAAAAJwAAAAAAAAABAAAAdCYAAAAAAAAAJgAAAAAAAAABAAAALg",
+					"AQAAAAAAAAABAAAAKQAAAAAAAAApAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					42,
+					1,
+					"insert",
+					{
+						"characters": ").toBe"
+					},
+					"BgAAACYAAAAAAAAAJwAAAAAAAAAAAAAAJwAAAAAAAAAoAAAAAAAAAAAAAAAoAAAAAAAAACkAAAAAAAAAAAAAACkAAAAAAAAAKgAAAAAAAAAAAAAAKgAAAAAAAAArAAAAAAAAAAAAAAArAAAAAAAAACwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAJgAAAAAAAAAmAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					43,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAACwAAAAAAAAALgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALAAAAAAAAAAsAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					44,
+					1,
+					"insert",
+					{
+						"characters": "2"
+					},
+					"AQAAAC0AAAAAAAAALgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALQAAAAAAAAAtAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					46,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAC8AAAAAAAAAMAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					54,
+					1,
+					"insert",
+					{
+						"characters": "\ntodo"
+					},
+					"BQAAADQAAAAAAAAANQAAAAAAAAAAAAAANQAAAAAAAAA2AAAAAAAAAAAAAAA2AAAAAAAAADcAAAAAAAAAAAAAADcAAAAAAAAAOAAAAAAAAAAAAAAAOAAAAAAAAAA5AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANAAAAAAAAAA0AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					55,
+					1,
+					"expand_snippet",
+					null,
+					"AgAAADUAAAAAAAAANQAAAAAAAAAEAAAAdG9kbzUAAAAAAAAARwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOQAAAAAAAAA5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					56,
+					1,
+					"insert",
+					{
+						"characters": "email"
+					},
+					"BQAAAEAAAAAAAAAAQQAAAAAAAAAEAAAAdGhpc0EAAAAAAAAAQgAAAAAAAAAAAAAAQgAAAAAAAABDAAAAAAAAAAAAAABDAAAAAAAAAEQAAAAAAAAAAAAAAEQAAAAAAAAARQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAQAAAAAAAAABEAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					57,
+					1,
+					"insert",
+					{
+						"characters": " ids"
+					},
+					"BAAAAEUAAAAAAAAARgAAAAAAAAAAAAAARgAAAAAAAABHAAAAAAAAAAAAAABHAAAAAAAAAEgAAAAAAAAAAAAAAEgAAAAAAAAASQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAARQAAAAAAAABFAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					58,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAEkAAAAAAAAASgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAASQAAAAAAAABJAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					59,
+					3,
+					"left_delete",
+					null,
+					"AwAAAEkAAAAAAAAASQAAAAAAAAABAAAAIEgAAAAAAAAASAAAAAAAAAABAAAAc0cAAAAAAAAARwAAAAAAAAABAAAAZA",
+					"AQAAAAAAAAABAAAASgAAAAAAAABKAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					60,
+					1,
+					"insert",
+					{
+						"characters": "s"
+					},
+					"AQAAAEcAAAAAAAAASAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAARwAAAAAAAABHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					61,
+					1,
+					"insert",
+					{
+						"characters": " sent"
+					},
+					"BQAAAEgAAAAAAAAASQAAAAAAAAAAAAAASQAAAAAAAABKAAAAAAAAAAAAAABKAAAAAAAAAEsAAAAAAAAAAAAAAEsAAAAAAAAATAAAAAAAAAAAAAAATAAAAAAAAABNAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAASAAAAAAAAABIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					62,
+					1,
+					"insert",
+					{
+						"characters": " to"
+					},
+					"AwAAAE0AAAAAAAAATgAAAAAAAAAAAAAATgAAAAAAAABPAAAAAAAAAAAAAABPAAAAAAAAAFAAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAATQAAAAAAAABNAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					63,
+					1,
+					"insert",
+					{
+						"characters": " a"
+					},
+					"AgAAAFAAAAAAAAAAUQAAAAAAAAAAAAAAUQAAAAAAAABSAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAUAAAAAAAAABQAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					64,
+					1,
+					"left_delete",
+					null,
+					"AQAAAFEAAAAAAAAAUQAAAAAAAAABAAAAYQ",
+					"AQAAAAAAAAABAAAAUgAAAAAAAABSAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					65,
+					1,
+					"insert",
+					{
+						"characters": "orders"
+					},
+					"BgAAAFEAAAAAAAAAUgAAAAAAAAAAAAAAUgAAAAAAAABTAAAAAAAAAAAAAABTAAAAAAAAAFQAAAAAAAAAAAAAAFQAAAAAAAAAVQAAAAAAAAAAAAAAVQAAAAAAAABWAAAAAAAAAAAAAABWAAAAAAAAAFcAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAUQAAAAAAAABRAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					73,
+					1,
+					"insert",
+					{
+						"characters": "cust"
+					},
+					"BAAAAFEAAAAAAAAAUgAAAAAAAAAGAAAAb3JkZXJzUgAAAAAAAABTAAAAAAAAAAAAAABTAAAAAAAAAFQAAAAAAAAAAAAAAFQAAAAAAAAAVQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAUQAAAAAAAABXAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					74,
+					2,
+					"left_delete",
+					null,
+					"AgAAAFQAAAAAAAAAVAAAAAAAAAABAAAAdFMAAAAAAAAAUwAAAAAAAAABAAAAcw",
+					"AQAAAAAAAAABAAAAVQAAAAAAAABVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					75,
+					1,
+					"insert",
+					{
+						"characters": "stomers"
+					},
+					"BwAAAFMAAAAAAAAAVAAAAAAAAAAAAAAAVAAAAAAAAABVAAAAAAAAAAAAAABVAAAAAAAAAFYAAAAAAAAAAAAAAFYAAAAAAAAAVwAAAAAAAAAAAAAAVwAAAAAAAABYAAAAAAAAAAAAAABYAAAAAAAAAFkAAAAAAAAAAAAAAFkAAAAAAAAAWgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAUwAAAAAAAABTAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					79,
+					1,
+					"insert",
+					{
+						"characters": "\nlet"
+					},
+					"BAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					80,
+					1,
+					"insert",
+					{
+						"characters": " app:"
+					},
+					"BQAAAAQAAAAAAAAABQAAAAAAAAAAAAAABQAAAAAAAAAGAAAAAAAAAAAAAAAGAAAAAAAAAAcAAAAAAAAAAAAAAAcAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAJAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					81,
+					1,
+					"insert",
+					{
+						"characters": " A"
+					},
+					"AgAAAAkAAAAAAAAACgAAAAAAAAAAAAAACgAAAAAAAAALAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACQAAAAAAAAAJAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					82,
+					1,
+					"copilot_accept_completion",
+					null,
+					"AgAAAAEAAAAAAAAAAQAAAAAAAAAKAAAAbGV0IGFwcDogQQEAAAAAAAAAFgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACwAAAAAAAAALAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					83,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAABYAAAAAAAAAFwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					84,
+					1,
+					"insert",
+					{
+						"characters": "tbefore"
+					},
+					"BwAAABcAAAAAAAAAGAAAAAAAAAAAAAAAGAAAAAAAAAAZAAAAAAAAAAAAAAAZAAAAAAAAABoAAAAAAAAAAAAAABoAAAAAAAAAGwAAAAAAAAAAAAAAGwAAAAAAAAAcAAAAAAAAAAAAAAAcAAAAAAAAAB0AAAAAAAAAAAAAAB0AAAAAAAAAHgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFwAAAAAAAAAXAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					89,
+					1,
+					"expand_snippet",
+					null,
+					"AgAAABcAAAAAAAAAFwAAAAAAAAAHAAAAdGJlZm9yZRcAAAAAAAAAOQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAHgAAAAAAAAAeAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					96,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { Application } from 'express';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 0
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 0
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 157
+					},
+					"AQAAAAAAAAAAAAAAJwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					99,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					104,
+					4,
+					"left_delete",
+					null,
+					"BAAAAFwAAAAAAAAAXAAAAAAAAAABAAAAc1sAAAAAAAAAWwAAAAAAAAABAAAAaVoAAAAAAAAAWgAAAAAAAAABAAAAaFkAAAAAAAAAWQAAAAAAAAABAAAAdA",
+					"AQAAAAAAAAABAAAAXQAAAAAAAABdAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					105,
+					1,
+					"insert",
+					{
+						"characters": "e"
+					},
+					"AQAAAFkAAAAAAAAAWgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAWQAAAAAAAABZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					106,
+					1,
+					"left_delete",
+					null,
+					"AQAAAFkAAAAAAAAAWQAAAAAAAAABAAAAZQ",
+					"AQAAAAAAAAABAAAAWgAAAAAAAABaAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					107,
+					1,
+					"insert",
+					{
+						"characters": "app"
+					},
+					"AwAAAFkAAAAAAAAAWgAAAAAAAAAAAAAAWgAAAAAAAABbAAAAAAAAAAAAAABbAAAAAAAAAFwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAWQAAAAAAAABZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					108,
+					1,
+					"insert",
+					{
+						"characters": " ="
+					},
+					"AgAAAFwAAAAAAAAAXQAAAAAAAAAAAAAAXQAAAAAAAABeAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAXAAAAAAAAABcAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					109,
+					1,
+					"insert",
+					{
+						"characters": " new"
+					},
+					"BAAAAF4AAAAAAAAAXwAAAAAAAAAAAAAAXwAAAAAAAABgAAAAAAAAAAAAAABgAAAAAAAAAGEAAAAAAAAAAAAAAGEAAAAAAAAAYgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAXgAAAAAAAABeAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					110,
+					1,
+					"insert",
+					{
+						"characters": " build_test"
+					},
+					"CwAAAGIAAAAAAAAAYwAAAAAAAAAAAAAAYwAAAAAAAABkAAAAAAAAAAAAAABkAAAAAAAAAGUAAAAAAAAAAAAAAGUAAAAAAAAAZgAAAAAAAAAAAAAAZgAAAAAAAABnAAAAAAAAAAAAAABnAAAAAAAAAGgAAAAAAAAAAAAAAGgAAAAAAAAAaQAAAAAAAAAAAAAAaQAAAAAAAABqAAAAAAAAAAAAAABqAAAAAAAAAGsAAAAAAAAAAAAAAGsAAAAAAAAAbAAAAAAAAAAAAAAAbAAAAAAAAABtAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAYgAAAAAAAABiAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					111,
+					1,
+					"insert_completion",
+					{
+						"completion": "lsp_select_completion {\"index\":1019,\"session_name\":\"LSP-typescript\"}",
+						"format": "command",
+						"keep_prefix": true,
+						"must_insert": false,
+						"query_change_id":
+						[
+							89,
+							110,
+							2
+						],
+						"trigger": "build_test_app"
+					},
+					"CwAAAGwAAAAAAAAAbAAAAAAAAAABAAAAdGsAAAAAAAAAawAAAAAAAAABAAAAc2oAAAAAAAAAagAAAAAAAAABAAAAZWkAAAAAAAAAaQAAAAAAAAABAAAAdGgAAAAAAAAAaAAAAAAAAAABAAAAX2cAAAAAAAAAZwAAAAAAAAABAAAAZGYAAAAAAAAAZgAAAAAAAAABAAAAbGUAAAAAAAAAZQAAAAAAAAABAAAAaWQAAAAAAAAAZAAAAAAAAAABAAAAdWMAAAAAAAAAYwAAAAAAAAABAAAAYmMAAAAAAAAAcQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAbQAAAAAAAABtAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					112,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { build_test_app } from '../util/TestApp';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": null
+					},
+					"AQAAACgAAAAAAAAAWgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAcQAAAAAAAABxAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					113,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAKMAAAAAAAAApQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAowAAAAAAAACjAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					115,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAKUAAAAAAAAApgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApQAAAAAAAAClAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					124,
+					2,
+					"right_delete",
+					null,
+					"AgAAAJEAAAAAAAAAkQAAAAAAAAADAAAAbmV3kQAAAAAAAACRAAAAAAAAAAEAAAAg",
+					"AQAAAAAAAAABAAAAkQAAAAAAAACUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					126,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAKIAAAAAAAAApAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAogAAAAAAAACiAAAAAAAAAP///////+9/"
+				],
+				[
+					127,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Delete to Hard BOL.sublime-macro"
+					},
+					"AQAAAKMAAAAAAAAAowAAAAAAAAABAAAACQ",
+					"AQAAAAAAAAABAAAApAAAAAAAAACkAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					128,
+					1,
+					"left_delete",
+					null,
+					"AQAAAKIAAAAAAAAAogAAAAAAAAABAAAACg",
+					"AQAAAAAAAAABAAAAowAAAAAAAACjAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					132,
+					1,
+					"left_delete",
+					null,
+					"AQAAAKcAAAAAAAAApwAAAAAAAAAzAAAAdGVzdChgMSsxYCwgYXN5bmMgKCkgPT4gewoJZXhwZWN0KDErMSkudG9CZSgyKTsKfSk7",
+					"AQAAAAAAAAABAAAA2gAAAAAAAACnAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					133,
+					1,
+					"insert",
+					{
+						"characters": "todo"
+					},
+					"BAAAAKcAAAAAAAAAqAAAAAAAAAAAAAAAqAAAAAAAAACpAAAAAAAAAAAAAACpAAAAAAAAAKoAAAAAAAAAAAAAAKoAAAAAAAAAqwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApwAAAAAAAACnAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					134,
+					1,
+					"expand_snippet",
+					null,
+					"AgAAAKcAAAAAAAAApwAAAAAAAAAEAAAAdG9kb6cAAAAAAAAAuQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAqwAAAAAAAACrAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					135,
+					1,
+					"insert",
+					{
+						"characters": "orders"
+					},
+					"BgAAALIAAAAAAAAAswAAAAAAAAAEAAAAdGhpc7MAAAAAAAAAtAAAAAAAAAAAAAAAtAAAAAAAAAC1AAAAAAAAAAAAAAC1AAAAAAAAALYAAAAAAAAAAAAAALYAAAAAAAAAtwAAAAAAAAAAAAAAtwAAAAAAAAC4AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAsgAAAAAAAAC2AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					136,
+					1,
+					"insert",
+					{
+						"characters": " page"
+					},
+					"BQAAALgAAAAAAAAAuQAAAAAAAAAAAAAAuQAAAAAAAAC6AAAAAAAAAAAAAAC6AAAAAAAAALsAAAAAAAAAAAAAALsAAAAAAAAAvAAAAAAAAAAAAAAAvAAAAAAAAAC9AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuAAAAAAAAAC4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					137,
+					11,
+					"left_delete",
+					null,
+					"CwAAALwAAAAAAAAAvAAAAAAAAAABAAAAZbsAAAAAAAAAuwAAAAAAAAABAAAAZ7oAAAAAAAAAugAAAAAAAAABAAAAYbkAAAAAAAAAuQAAAAAAAAABAAAAcLgAAAAAAAAAuAAAAAAAAAABAAAAILcAAAAAAAAAtwAAAAAAAAABAAAAc7YAAAAAAAAAtgAAAAAAAAABAAAAcrUAAAAAAAAAtQAAAAAAAAABAAAAZbQAAAAAAAAAtAAAAAAAAAABAAAAZLMAAAAAAAAAswAAAAAAAAABAAAAcrIAAAAAAAAAsgAAAAAAAAABAAAAbw",
+					"AQAAAAAAAAABAAAAvQAAAAAAAAC9AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					138,
+					1,
+					"insert",
+					{
+						"characters": "can"
+					},
+					"AwAAALIAAAAAAAAAswAAAAAAAAAAAAAAswAAAAAAAAC0AAAAAAAAAAAAAAC0AAAAAAAAALUAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAsgAAAAAAAACyAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					139,
+					1,
+					"insert",
+					{
+						"characters": " see"
+					},
+					"BAAAALUAAAAAAAAAtgAAAAAAAAAAAAAAtgAAAAAAAAC3AAAAAAAAAAAAAAC3AAAAAAAAALgAAAAAAAAAAAAAALgAAAAAAAAAuQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAtQAAAAAAAAC1AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					140,
+					1,
+					"insert",
+					{
+						"characters": " form"
+					},
+					"BQAAALkAAAAAAAAAugAAAAAAAAAAAAAAugAAAAAAAAC7AAAAAAAAAAAAAAC7AAAAAAAAALwAAAAAAAAAAAAAALwAAAAAAAAAvQAAAAAAAAAAAAAAvQAAAAAAAAC+AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuQAAAAAAAAC5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					141,
+					1,
+					"insert",
+					{
+						"characters": " on"
+					},
+					"AwAAAL4AAAAAAAAAvwAAAAAAAAAAAAAAvwAAAAAAAADAAAAAAAAAAAAAAADAAAAAAAAAAMEAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAvgAAAAAAAAC+AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					142,
+					1,
+					"insert",
+					{
+						"characters": " orders"
+					},
+					"BwAAAMEAAAAAAAAAwgAAAAAAAAAAAAAAwgAAAAAAAADDAAAAAAAAAAAAAADDAAAAAAAAAMQAAAAAAAAAAAAAAMQAAAAAAAAAxQAAAAAAAAAAAAAAxQAAAAAAAADGAAAAAAAAAAAAAADGAAAAAAAAAMcAAAAAAAAAAAAAAMcAAAAAAAAAyAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAwQAAAAAAAADBAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					143,
+					1,
+					"insert",
+					{
+						"characters": " page"
+					},
+					"BQAAAMgAAAAAAAAAyQAAAAAAAAAAAAAAyQAAAAAAAADKAAAAAAAAAAAAAADKAAAAAAAAAMsAAAAAAAAAAAAAAMsAAAAAAAAAzAAAAAAAAAAAAAAAzAAAAAAAAADNAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAyAAAAAAAAADIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					148,
+					2,
+					"left_delete",
+					null,
+					"AgAAAKwAAAAAAAAArAAAAAAAAAAEAAAAdG9kb6sAAAAAAAAAqwAAAAAAAAABAAAALg",
+					"AQAAAAAAAAABAAAArAAAAAAAAACwAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					151,
+					1,
+					"insert",
+					{
+						"characters": "home"
+					},
+					"BAAAAL0AAAAAAAAAvgAAAAAAAAALAAAAb3JkZXJzIHBhZ2W+AAAAAAAAAL8AAAAAAAAAAAAAAL8AAAAAAAAAwAAAAAAAAAAAAAAAwAAAAAAAAADBAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAyAAAAAAAAAC9AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					152,
+					1,
+					"insert",
+					{
+						"characters": " page"
+					},
+					"BQAAAMEAAAAAAAAAwgAAAAAAAAAAAAAAwgAAAAAAAADDAAAAAAAAAAAAAADDAAAAAAAAAMQAAAAAAAAAAAAAAMQAAAAAAAAAxQAAAAAAAAAAAAAAxQAAAAAAAADGAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAwQAAAAAAAADBAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					155,
+					1,
+					"insert",
+					{
+						"characters": ","
+					},
+					"AQAAAMcAAAAAAAAAyAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAxwAAAAAAAADHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					156,
+					1,
+					"insert",
+					{
+						"characters": " async"
+					},
+					"BgAAAMgAAAAAAAAAyQAAAAAAAAAAAAAAyQAAAAAAAADKAAAAAAAAAAAAAADKAAAAAAAAAMsAAAAAAAAAAAAAAMsAAAAAAAAAzAAAAAAAAAAAAAAAzAAAAAAAAADNAAAAAAAAAAAAAADNAAAAAAAAAM4AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAyAAAAAAAAADIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					157,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAM4AAAAAAAAAzwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAzgAAAAAAAADOAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					158,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAM8AAAAAAAAA0QAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAzwAAAAAAAADPAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					160,
+					1,
+					"insert",
+					{
+						"characters": " =?"
+					},
+					"AwAAANEAAAAAAAAA0gAAAAAAAAAAAAAA0gAAAAAAAADTAAAAAAAAAAAAAADTAAAAAAAAANQAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA0QAAAAAAAADRAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					161,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAANQAAAAAAAAA1QAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA1AAAAAAAAADUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					162,
+					2,
+					"left_delete",
+					null,
+					"AgAAANQAAAAAAAAA1AAAAAAAAAABAAAAINMAAAAAAAAA0wAAAAAAAAABAAAAPw",
+					"AQAAAAAAAAABAAAA1QAAAAAAAADVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					163,
+					1,
+					"insert",
+					{
+						"characters": ">"
+					},
+					"AQAAANMAAAAAAAAA1AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA0wAAAAAAAADTAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					164,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAANQAAAAAAAAA1QAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA1AAAAAAAAADUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					165,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAANUAAAAAAAAA1wAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA1QAAAAAAAADVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					168,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line in Braces.sublime-macro"
+					},
+					"AwAAANYAAAAAAAAA1wAAAAAAAAAAAAAA1wAAAAAAAADYAAAAAAAAAAAAAADXAAAAAAAAANgAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA1gAAAAAAAADWAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					169,
+					1,
+					"insert",
+					{
+						"characters": "su"
+					},
+					"AgAAANgAAAAAAAAA2QAAAAAAAAAAAAAA2QAAAAAAAADaAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA2AAAAAAAAADYAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					170,
+					2,
+					"left_delete",
+					null,
+					"AgAAANkAAAAAAAAA2QAAAAAAAAABAAAAddgAAAAAAAAA2AAAAAAAAAABAAAAcw",
+					"AQAAAAAAAAABAAAA2gAAAAAAAADaAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					178,
+					1,
+					"paste",
+					null,
+					"AQAAANgAAAAAAAAABQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA2AAAAAAAAADYAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					179,
+					1,
+					"insert",
+					{
+						"characters": "\nex"
+					},
+					"AwAAAAUBAAAAAAAABwEAAAAAAAAAAAAABwEAAAAAAAAIAQAAAAAAAAAAAAAIAQAAAAAAAAkBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABQEAAAAAAAAFAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					180,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAgBAAAAAAAACAEAAAAAAAABAAAAeA",
+					"AQAAAAAAAAABAAAACQEAAAAAAAAJAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					188,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAFkAAAAAAAAAWgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAWQAAAAAAAABZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					189,
+					1,
+					"paste",
+					null,
+					"AQAAAFoAAAAAAAAAfwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAWgAAAAAAAABaAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					192,
+					1,
+					"left_delete",
+					null,
+					"AQAAAC0BAAAAAAAALQEAAAAAAAABAAAAZQ",
+					"AQAAAAAAAAABAAAALgEAAAAAAAAuAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					193,
+					1,
+					"insert",
+					{
+						"characters": "c"
+					},
+					"AQAAAC0BAAAAAAAALgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALQEAAAAAAAAtAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					194,
+					1,
+					"left_delete",
+					null,
+					"AQAAAC0BAAAAAAAALQEAAAAAAAABAAAAYw",
+					"AQAAAAAAAAABAAAALgEAAAAAAAAuAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					195,
+					1,
+					"insert",
+					{
+						"characters": "expect"
+					},
+					"BgAAAC0BAAAAAAAALgEAAAAAAAAAAAAALgEAAAAAAAAvAQAAAAAAAAAAAAAvAQAAAAAAADABAAAAAAAAAAAAADABAAAAAAAAMQEAAAAAAAAAAAAAMQEAAAAAAAAyAQAAAAAAAAAAAAAyAQAAAAAAADMBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALQEAAAAAAAAtAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					196,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAADMBAAAAAAAANQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMwEAAAAAAAAzAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					197,
+					1,
+					"insert",
+					{
+						"characters": "response"
+					},
+					"CAAAADQBAAAAAAAANQEAAAAAAAAAAAAANQEAAAAAAAA2AQAAAAAAAAAAAAA2AQAAAAAAADcBAAAAAAAAAAAAADcBAAAAAAAAOAEAAAAAAAAAAAAAOAEAAAAAAAA5AQAAAAAAAAAAAAA5AQAAAAAAADoBAAAAAAAAAAAAADoBAAAAAAAAOwEAAAAAAAAAAAAAOwEAAAAAAAA8AQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANAEAAAAAAAA0AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					198,
+					1,
+					"left_delete",
+					null,
+					"AQAAADsBAAAAAAAAOwEAAAAAAAABAAAAZQ",
+					"AQAAAAAAAAABAAAAPAEAAAAAAAA8AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					199,
+					1,
+					"copilot_accept_completion",
+					null,
+					"AgAAACwBAAAAAAAALAEAAAAAAAAQAAAACWV4cGVjdChyZXNwb25zKSwBAAAAAAAATwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOwEAAAAAAAA7AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					201,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { Application } from 'express';\nimport * as request from 'supertest';\nimport { build_test_app } from '../util/TestApp';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 1
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 4
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 324
+					},
+					"AwAAAFoAAAAAAAAAWgAAAAAAAAAmAAAAaW1wb3J0ICogYXMgcmVxdWVzdCBmcm9tICdzdXBlcnRlc3QnOwooAAAAAAAAACgAAAAAAAAAMgAAAGltcG9ydCB7IGJ1aWxkX3Rlc3RfYXBwIH0gZnJvbSAnLi4vdXRpbC9UZXN0QXBwJzsKAQAAAAAAAACAAAAAAAAAACcAAABpbXBvcnQgeyBBcHBsaWNhdGlvbiB9IGZyb20gJ2V4cHJlc3MnOwo",
+					"AQAAAAAAAAABAAAATwEAAAAAAABPAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					218,
+					5,
+					"left_delete",
+					null,
+					"BQAAADMAAAAAAAAAMwAAAAAAAAABAAAAIDIAAAAAAAAAMgAAAAAAAAABAAAAczEAAAAAAAAAMQAAAAAAAAABAAAAYTAAAAAAAAAAMAAAAAAAAAABAAAAIC8AAAAAAAAALwAAAAAAAAABAAAAKg",
+					"AQAAAAAAAAABAAAANAAAAAAAAAA0AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					220,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import { Application } from 'express';\nimport request from 'supertest';\nimport { build_test_app } from '../util/TestApp';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 1
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 4
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 332
+					},
+					"AwAAAEkAAAAAAAAASQAAAAAAAAAyAAAAaW1wb3J0IHsgYnVpbGRfdGVzdF9hcHAgfSBmcm9tICcuLi91dGlsL1Rlc3RBcHAnOwooAAAAAAAAACgAAAAAAAAAIQAAAGltcG9ydCByZXF1ZXN0IGZyb20gJ3N1cGVydGVzdCc7CgEAAAAAAAAAewAAAAAAAAAnAAAAaW1wb3J0IHsgQXBwbGljYXRpb24gfSBmcm9tICdleHByZXNzJzsK",
+					"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					226,
+					1,
+					"left_delete",
+					null,
+					"AQAAACMBAAAAAAAAIwEAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAJAEAAAAAAAAkAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					227,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAACMBAAAAAAAAJAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIwEAAAAAAAAjAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					229,
+					1,
+					"left_delete",
+					null,
+					"AQAAACABAAAAAAAAIAEAAAAAAAABAAAAKA",
+					"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					230,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAACABAAAAAAAAIQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIAEAAAAAAAAgAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					232,
+					1,
+					"left_delete",
+					null,
+					"AQAAACABAAAAAAAAIAEAAAAAAAABAAAAYA",
+					"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					233,
+					1,
+					"insert",
+					{
+						"characters": "("
+					},
+					"AQAAACABAAAAAAAAIQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIAEAAAAAAAAgAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					235,
+					1,
+					"left_delete",
+					null,
+					"AQAAACMBAAAAAAAAIwEAAAAAAAABAAAAYA",
+					"AQAAAAAAAAABAAAAJAEAAAAAAAAkAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					236,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAACMBAAAAAAAAJAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIwEAAAAAAAAjAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					238,
+					1,
+					"left_delete",
+					null,
+					"AQAAACEBAAAAAAAAIQEAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAIgEAAAAAAAAiAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					239,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAACEBAAAAAAAAIgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					241,
+					1,
+					"insert",
+					{
+						"characters": "\nconst"
+					},
+					"BgAAAEoBAAAAAAAATAEAAAAAAAAAAAAATAEAAAAAAABNAQAAAAAAAAAAAABNAQAAAAAAAE4BAAAAAAAAAAAAAE4BAAAAAAAATwEAAAAAAAAAAAAATwEAAAAAAABQAQAAAAAAAAAAAABQAQAAAAAAAFEBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAASgEAAAAAAABKAQAAAAAAAAAAAAAAgHZA"
+				],
+				[
+					242,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAFEBAAAAAAAAUgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAUQEAAAAAAABRAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					243,
+					1,
+					"insert",
+					{
+						"characters": "htmkl"
+					},
+					"BQAAAFIBAAAAAAAAUwEAAAAAAAAAAAAAUwEAAAAAAABUAQAAAAAAAAAAAABUAQAAAAAAAFUBAAAAAAAAAAAAAFUBAAAAAAAAVgEAAAAAAAAAAAAAVgEAAAAAAABXAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAUgEAAAAAAABSAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					244,
+					2,
+					"left_delete",
+					null,
+					"AgAAAFYBAAAAAAAAVgEAAAAAAAABAAAAbFUBAAAAAAAAVQEAAAAAAAABAAAAaw",
+					"AQAAAAAAAAABAAAAVwEAAAAAAABXAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					245,
+					1,
+					"insert",
+					{
+						"characters": "l"
+					},
+					"AQAAAFUBAAAAAAAAVgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAVQEAAAAAAABVAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					246,
+					1,
+					"insert",
+					{
+						"characters": " ="
+					},
+					"AgAAAFYBAAAAAAAAVwEAAAAAAAAAAAAAVwEAAAAAAABYAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAVgEAAAAAAABWAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					247,
+					1,
+					"insert",
+					{
+						"characters": " cheerio.load"
+					},
+					"DQAAAFgBAAAAAAAAWQEAAAAAAAAAAAAAWQEAAAAAAABaAQAAAAAAAAAAAABaAQAAAAAAAFsBAAAAAAAAAAAAAFsBAAAAAAAAXAEAAAAAAAAAAAAAXAEAAAAAAABdAQAAAAAAAAAAAABdAQAAAAAAAF4BAAAAAAAAAAAAAF4BAAAAAAAAXwEAAAAAAAAAAAAAXwEAAAAAAABgAQAAAAAAAAAAAABgAQAAAAAAAGEBAAAAAAAAAAAAAGEBAAAAAAAAYgEAAAAAAAAAAAAAYgEAAAAAAABjAQAAAAAAAAAAAABjAQAAAAAAAGQBAAAAAAAAAAAAAGQBAAAAAAAAZQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAWAEAAAAAAABYAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					248,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAGUBAAAAAAAAZwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAZQEAAAAAAABlAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					249,
+					1,
+					"insert",
+					{
+						"characters": "response."
+					},
+					"CQAAAGYBAAAAAAAAZwEAAAAAAAAAAAAAZwEAAAAAAABoAQAAAAAAAAAAAABoAQAAAAAAAGkBAAAAAAAAAAAAAGkBAAAAAAAAagEAAAAAAAAAAAAAagEAAAAAAABrAQAAAAAAAAAAAABrAQAAAAAAAGwBAAAAAAAAAAAAAGwBAAAAAAAAbQEAAAAAAAAAAAAAbQEAAAAAAABuAQAAAAAAAAAAAABuAQAAAAAAAG8BAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAZgEAAAAAAABmAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					250,
+					1,
+					"copilot_accept_completion",
+					null,
+					"AgAAAEsBAAAAAAAASwEAAAAAAAAlAAAACWNvbnN0IGh0bWwgPSBjaGVlcmlvLmxvYWQocmVzcG9uc2UuKUsBAAAAAAAAdQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAbwEAAAAAAABvAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					258,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAHsAAAAAAAAAfAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAewAAAAAAAAB7AAAAAAAAAAAAAAAAAGZA"
+				],
+				[
+					260,
+					1,
+					"insert",
+					{
+						"characters": "import"
+					},
+					"BgAAAHsAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAAB9AAAAAAAAAAAAAAB9AAAAAAAAAH4AAAAAAAAAAAAAAH4AAAAAAAAAfwAAAAAAAAAAAAAAfwAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAIEAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAewAAAAAAAAB7AAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					261,
+					1,
+					"insert",
+					{
+						"characters": " *"
+					},
+					"AgAAAIEAAAAAAAAAggAAAAAAAAAAAAAAggAAAAAAAACDAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAgQAAAAAAAACBAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					262,
+					1,
+					"insert",
+					{
+						"characters": " as"
+					},
+					"AwAAAIMAAAAAAAAAhAAAAAAAAAAAAAAAhAAAAAAAAACFAAAAAAAAAAAAAACFAAAAAAAAAIYAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAgwAAAAAAAACDAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					263,
+					1,
+					"insert",
+					{
+						"characters": " cheerio"
+					},
+					"CAAAAIYAAAAAAAAAhwAAAAAAAAAAAAAAhwAAAAAAAACIAAAAAAAAAAAAAACIAAAAAAAAAIkAAAAAAAAAAAAAAIkAAAAAAAAAigAAAAAAAAAAAAAAigAAAAAAAACLAAAAAAAAAAAAAACLAAAAAAAAAIwAAAAAAAAAAAAAAIwAAAAAAAAAjQAAAAAAAAAAAAAAjQAAAAAAAACOAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAhgAAAAAAAACGAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					264,
+					1,
+					"insert",
+					{
+						"characters": " from"
+					},
+					"BQAAAI4AAAAAAAAAjwAAAAAAAAAAAAAAjwAAAAAAAACQAAAAAAAAAAAAAACQAAAAAAAAAJEAAAAAAAAAAAAAAJEAAAAAAAAAkgAAAAAAAAAAAAAAkgAAAAAAAACTAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAjgAAAAAAAACOAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					265,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAJMAAAAAAAAAlAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAkwAAAAAAAACTAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					266,
+					1,
+					"insert_snippet",
+					{
+						"contents": "'$0'"
+					},
+					"AQAAAJQAAAAAAAAAlgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAlAAAAAAAAACUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					267,
+					1,
+					"insert",
+					{
+						"characters": "cheeriol"
+					},
+					"CAAAAJUAAAAAAAAAlgAAAAAAAAAAAAAAlgAAAAAAAACXAAAAAAAAAAAAAACXAAAAAAAAAJgAAAAAAAAAAAAAAJgAAAAAAAAAmQAAAAAAAAAAAAAAmQAAAAAAAACaAAAAAAAAAAAAAACaAAAAAAAAAJsAAAAAAAAAAAAAAJsAAAAAAAAAnAAAAAAAAAAAAAAAnAAAAAAAAACdAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAlQAAAAAAAACVAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					268,
+					1,
+					"left_delete",
+					null,
+					"AQAAAJwAAAAAAAAAnAAAAAAAAAABAAAAbA",
+					"AQAAAAAAAAABAAAAnQAAAAAAAACdAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					269,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAJwAAAAAAAAAnQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAnAAAAAAAAACcAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					270,
+					1,
+					"left_delete",
+					null,
+					"AQAAAJwAAAAAAAAAnAAAAAAAAAABAAAAOw",
+					"AQAAAAAAAAABAAAAnQAAAAAAAACdAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					272,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAJ0AAAAAAAAAngAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAnQAAAAAAAACdAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					274,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import * as cheerio from 'cheerio';\nimport { Application } from 'express';\nimport request from 'supertest';\nimport { build_test_app } from '../util/TestApp';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 1
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 4
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 5
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 4
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 426
+					},
+					"BAAAAHsAAAAAAAAAewAAAAAAAAAkAAAAaW1wb3J0ICogYXMgY2hlZXJpbyBmcm9tICdjaGVlcmlvJzsKSQAAAAAAAABJAAAAAAAAADIAAABpbXBvcnQgeyBidWlsZF90ZXN0X2FwcCB9IGZyb20gJy4uL3V0aWwvVGVzdEFwcCc7CigAAAAAAAAAKAAAAAAAAAAhAAAAaW1wb3J0IHJlcXVlc3QgZnJvbSAnc3VwZXJ0ZXN0JzsKAQAAAAAAAACfAAAAAAAAACcAAABpbXBvcnQgeyBBcHBsaWNhdGlvbiB9IGZyb20gJ2V4cHJlc3MnOwo",
+					"AQAAAAAAAAABAAAAngAAAAAAAACeAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					278,
+					1,
+					"insert",
+					{
+						"characters": "\nexpect"
+					},
+					"BwAAAJkBAAAAAAAAmwEAAAAAAAAAAAAAmwEAAAAAAACcAQAAAAAAAAAAAACcAQAAAAAAAJ0BAAAAAAAAAAAAAJ0BAAAAAAAAngEAAAAAAAAAAAAAngEAAAAAAACfAQAAAAAAAAAAAACfAQAAAAAAAKABAAAAAAAAAAAAAKABAAAAAAAAoQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAmQEAAAAAAACZAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					279,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAKEBAAAAAAAAowEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAoQEAAAAAAAChAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					280,
+					1,
+					"insert",
+					{
+						"characters": "html"
+					},
+					"BAAAAKIBAAAAAAAAowEAAAAAAAAAAAAAowEAAAAAAACkAQAAAAAAAAAAAACkAQAAAAAAAKUBAAAAAAAAAAAAAKUBAAAAAAAApgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAogEAAAAAAACiAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					281,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAKYBAAAAAAAAqAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApgEAAAAAAACmAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					282,
+					1,
+					"insert_snippet",
+					{
+						"contents": "`$0`"
+					},
+					"AQAAAKcBAAAAAAAAqQEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApwEAAAAAAACnAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					283,
+					1,
+					"insert",
+					{
+						"characters": "h1"
+					},
+					"AgAAAKgBAAAAAAAAqQEAAAAAAAAAAAAAqQEAAAAAAACqAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAqAEAAAAAAACoAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					285,
+					1,
+					"insert",
+					{
+						"characters": ".text"
+					},
+					"BQAAAKwBAAAAAAAArQEAAAAAAAAAAAAArQEAAAAAAACuAQAAAAAAAAAAAACuAQAAAAAAAK8BAAAAAAAAAAAAAK8BAAAAAAAAsAEAAAAAAAAAAAAAsAEAAAAAAACxAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAArAEAAAAAAACsAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					286,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAALEBAAAAAAAAswEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAsQEAAAAAAACxAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					288,
+					1,
+					"insert",
+					{
+						"characters": ".toBe"
+					},
+					"BQAAALQBAAAAAAAAtQEAAAAAAAAAAAAAtQEAAAAAAAC2AQAAAAAAAAAAAAC2AQAAAAAAALcBAAAAAAAAAAAAALcBAAAAAAAAuAEAAAAAAAAAAAAAuAEAAAAAAAC5AQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAtAEAAAAAAAC0AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					289,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAALkBAAAAAAAAuwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuQEAAAAAAAC5AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					290,
+					1,
+					"insert_snippet",
+					{
+						"contents": "`$0`"
+					},
+					"AQAAALoBAAAAAAAAvAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAugEAAAAAAAC6AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					291,
+					1,
+					"insert",
+					{
+						"characters": "Mak"
+					},
+					"AwAAALsBAAAAAAAAvAEAAAAAAAAAAAAAvAEAAAAAAAC9AQAAAAAAAAAAAAC9AQAAAAAAAL4BAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuwEAAAAAAAC7AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					292,
+					3,
+					"left_delete",
+					null,
+					"AwAAAL0BAAAAAAAAvQEAAAAAAAABAAAAa7wBAAAAAAAAvAEAAAAAAAABAAAAYbsBAAAAAAAAuwEAAAAAAAABAAAATQ",
+					"AQAAAAAAAAABAAAAvgEAAAAAAAC+AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					293,
+					1,
+					"insert",
+					{
+						"characters": "Make"
+					},
+					"BAAAALsBAAAAAAAAvAEAAAAAAAAAAAAAvAEAAAAAAAC9AQAAAAAAAAAAAAC9AQAAAAAAAL4BAAAAAAAAAAAAAL4BAAAAAAAAvwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuwEAAAAAAAC7AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					294,
+					1,
+					"insert",
+					{
+						"characters": " n"
+					},
+					"AgAAAL8BAAAAAAAAwAEAAAAAAAAAAAAAwAEAAAAAAADBAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAvwEAAAAAAAC/AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					295,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAMEBAAAAAAAAwgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAwQEAAAAAAADBAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					296,
+					2,
+					"left_delete",
+					null,
+					"AgAAAMEBAAAAAAAAwQEAAAAAAAABAAAAIMABAAAAAAAAwAEAAAAAAAABAAAAbg",
+					"AQAAAAAAAAABAAAAwgEAAAAAAADCAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					297,
+					1,
+					"insert",
+					{
+						"characters": "an"
+					},
+					"AgAAAMABAAAAAAAAwQEAAAAAAAAAAAAAwQEAAAAAAADCAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAwAEAAAAAAADAAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					298,
+					1,
+					"insert",
+					{
+						"characters": " order"
+					},
+					"BgAAAMIBAAAAAAAAwwEAAAAAAAAAAAAAwwEAAAAAAADEAQAAAAAAAAAAAADEAQAAAAAAAMUBAAAAAAAAAAAAAMUBAAAAAAAAxgEAAAAAAAAAAAAAxgEAAAAAAADHAQAAAAAAAAAAAADHAQAAAAAAAMgBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAwgEAAAAAAADCAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					300,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import * as cheerio from 'cheerio';\nimport { Application } from 'express';\nimport request from 'supertest';\nimport { build_test_app } from '../util/TestApp';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 1
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 4
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 5
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 4
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 482
+					},
+					"BAAAAG0AAAAAAAAAbQAAAAAAAAAyAAAAaW1wb3J0IHsgYnVpbGRfdGVzdF9hcHAgfSBmcm9tICcuLi91dGlsL1Rlc3RBcHAnOwpMAAAAAAAAAEwAAAAAAAAAIQAAAGltcG9ydCByZXF1ZXN0IGZyb20gJ3N1cGVydGVzdCc7CiUAAAAAAAAAJQAAAAAAAAAnAAAAaW1wb3J0IHsgQXBwbGljYXRpb24gfSBmcm9tICdleHByZXNzJzsKAQAAAAAAAACfAAAAAAAAACQAAABpbXBvcnQgKiBhcyBjaGVlcmlvIGZyb20gJ2NoZWVyaW8nOwo",
+					"AQAAAAAAAAABAAAAyAEAAAAAAADIAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					310,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAMoBAAAAAAAAywEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAygEAAAAAAADKAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					312,
+					1,
+					"lsp_apply_document_edit",
+					{
+						"changes":
+						[
+							{
+								"newText": "import * as cheerio from 'cheerio';\nimport { Application } from 'express';\nimport request from 'supertest';\nimport { build_test_app } from '../util/TestApp';\n",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 2
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 1
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 3
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 2
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 4
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 3
+									}
+								}
+							},
+							{
+								"newText": "",
+								"range":
+								{
+									"end":
+									{
+										"character": 0,
+										"line": 5
+									},
+									"start":
+									{
+										"character": 0,
+										"line": 4
+									}
+								}
+							}
+						],
+						"process_placeholders": false,
+						"required_view_version": 487
+					},
+					"BAAAAG0AAAAAAAAAbQAAAAAAAAAyAAAAaW1wb3J0IHsgYnVpbGRfdGVzdF9hcHAgfSBmcm9tICcuLi91dGlsL1Rlc3RBcHAnOwpMAAAAAAAAAEwAAAAAAAAAIQAAAGltcG9ydCByZXF1ZXN0IGZyb20gJ3N1cGVydGVzdCc7CiUAAAAAAAAAJQAAAAAAAAAnAAAAaW1wb3J0IHsgQXBwbGljYXRpb24gfSBmcm9tICdleHByZXNzJzsKAQAAAAAAAACfAAAAAAAAACQAAABpbXBvcnQgKiBhcyBjaGVlcmlvIGZyb20gJ2NoZWVyaW8nOwo",
+					"AQAAAAAAAAABAAAAywEAAAAAAADLAQAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "src/services/email/ConsoleEmailService.ts",
+			"settings":
+			{
+				"buffer_size": 309,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					1,
+					1,
+					"insert",
+					{
+						"characters": "\nexport"
+					},
+					"BwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAFAAAAAAAAAAAAAAAFAAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					2,
+					1,
+					"insert",
+					{
+						"characters": " class"
+					},
+					"BgAAAAcAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAJAAAAAAAAAAAAAAAJAAAAAAAAAAoAAAAAAAAAAAAAAAoAAAAAAAAACwAAAAAAAAAAAAAACwAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAAA0AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					3,
+					1,
+					"insert",
+					{
+						"characters": " ConsoleEMai"
+					},
+					"DAAAAA0AAAAAAAAADgAAAAAAAAAAAAAADgAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAEQAAAAAAAAAAAAAAEQAAAAAAAAASAAAAAAAAAAAAAAASAAAAAAAAABMAAAAAAAAAAAAAABMAAAAAAAAAFAAAAAAAAAAAAAAAFAAAAAAAAAAVAAAAAAAAAAAAAAAVAAAAAAAAABYAAAAAAAAAAAAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABkAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAADQAAAAAAAAANAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					4,
+					3,
+					"left_delete",
+					null,
+					"AwAAABgAAAAAAAAAGAAAAAAAAAABAAAAaRcAAAAAAAAAFwAAAAAAAAABAAAAYRYAAAAAAAAAFgAAAAAAAAABAAAATQ",
+					"AQAAAAAAAAABAAAAGQAAAAAAAAAZAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					5,
+					1,
+					"insert",
+					{
+						"characters": "mailService"
+					},
+					"CwAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABkAAAAAAAAAAAAAABkAAAAAAAAAGgAAAAAAAAAAAAAAGgAAAAAAAAAbAAAAAAAAAAAAAAAbAAAAAAAAABwAAAAAAAAAAAAAABwAAAAAAAAAHQAAAAAAAAAAAAAAHQAAAAAAAAAeAAAAAAAAAAAAAAAeAAAAAAAAAB8AAAAAAAAAAAAAAB8AAAAAAAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAhAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					6,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAACEAAAAAAAAAIgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIQAAAAAAAAAhAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					7,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAACIAAAAAAAAAJAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIgAAAAAAAAAiAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					10,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line in Braces.sublime-macro"
+					},
+					"AwAAACMAAAAAAAAAJAAAAAAAAAAAAAAAJAAAAAAAAAAlAAAAAAAAAAAAAAAkAAAAAAAAACUAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAIwAAAAAAAAAjAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					11,
+					1,
+					"insert",
+					{
+						"characters": "async"
+					},
+					"BQAAACUAAAAAAAAAJgAAAAAAAAAAAAAAJgAAAAAAAAAnAAAAAAAAAAAAAAAnAAAAAAAAACgAAAAAAAAAAAAAACgAAAAAAAAAKQAAAAAAAAAAAAAAKQAAAAAAAAAqAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAJQAAAAAAAAAlAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					12,
+					1,
+					"insert",
+					{
+						"characters": " sedn"
+					},
+					"BQAAACoAAAAAAAAAKwAAAAAAAAAAAAAAKwAAAAAAAAAsAAAAAAAAAAAAAAAsAAAAAAAAAC0AAAAAAAAAAAAAAC0AAAAAAAAALgAAAAAAAAAAAAAALgAAAAAAAAAvAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAKgAAAAAAAAAqAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					13,
+					2,
+					"left_delete",
+					null,
+					"AgAAAC4AAAAAAAAALgAAAAAAAAABAAAAbi0AAAAAAAAALQAAAAAAAAABAAAAZA",
+					"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					14,
+					1,
+					"insert",
+					{
+						"characters": "nd"
+					},
+					"AgAAAC0AAAAAAAAALgAAAAAAAAAAAAAALgAAAAAAAAAvAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALQAAAAAAAAAtAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					15,
+					1,
+					"insert_snippet",
+					{
+						"contents": "($0)"
+					},
+					"AQAAAC8AAAAAAAAAMQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					16,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAADAAAAAAAAAAMgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMAAAAAAAAAAwAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					20,
+					1,
+					"insert",
+					{
+						"characters": ":"
+					},
+					"AQAAADMAAAAAAAAANAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMwAAAAAAAAAzAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					21,
+					1,
+					"insert",
+					{
+						"characters": " void"
+					},
+					"BQAAADQAAAAAAAAANQAAAAAAAAAAAAAANQAAAAAAAAA2AAAAAAAAAAAAAAA2AAAAAAAAADcAAAAAAAAAAAAAADcAAAAAAAAAOAAAAAAAAAAAAAAAOAAAAAAAAAA5AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANAAAAAAAAAA0AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					22,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAADkAAAAAAAAAOgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOQAAAAAAAAA5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					23,
+					1,
+					"insert_snippet",
+					{
+						"contents": "{$0}"
+					},
+					"AQAAADoAAAAAAAAAPAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOgAAAAAAAAA6AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					28,
+					1,
+					"insert",
+					{
+						"characters": "Promise<"
+					},
+					"CAAAADUAAAAAAAAANgAAAAAAAAAAAAAANgAAAAAAAAA3AAAAAAAAAAAAAAA3AAAAAAAAADgAAAAAAAAAAAAAADgAAAAAAAAAOQAAAAAAAAAAAAAAOQAAAAAAAAA6AAAAAAAAAAAAAAA6AAAAAAAAADsAAAAAAAAAAAAAADsAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAAA9AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANQAAAAAAAAA1AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					30,
+					1,
+					"insert",
+					{
+						"characters": ">"
+					},
+					"AQAAAEEAAAAAAAAAQgAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAQQAAAAAAAABBAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					31,
+					5,
+					"left_delete",
+					null,
+					"BQAAAEEAAAAAAAAAQQAAAAAAAAABAAAAPkAAAAAAAAAAQAAAAAAAAAABAAAAZD8AAAAAAAAAPwAAAAAAAAABAAAAaT4AAAAAAAAAPgAAAAAAAAABAAAAbz0AAAAAAAAAPQAAAAAAAAABAAAAdg",
+					"AQAAAAAAAAABAAAAQgAAAAAAAABCAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					32,
+					1,
+					"insert",
+					{
+						"characters": "boolean>"
+					},
+					"CAAAAD0AAAAAAAAAPgAAAAAAAAAAAAAAPgAAAAAAAAA/AAAAAAAAAAAAAAA/AAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAQQAAAAAAAAAAAAAAQQAAAAAAAABCAAAAAAAAAAAAAABCAAAAAAAAAEMAAAAAAAAAAAAAAEMAAAAAAAAARAAAAAAAAAAAAAAARAAAAAAAAABFAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPQAAAAAAAAA9AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					34,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line in Braces.sublime-macro"
+					},
+					"BAAAAEcAAAAAAAAASQAAAAAAAAAAAAAASQAAAAAAAABLAAAAAAAAAAAAAABIAAAAAAAAAEgAAAAAAAAAAQAAAAlIAAAAAAAAAEoAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAARwAAAAAAAABHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					39,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line in Braces.sublime-macro"
+					},
+					"BQAAADEAAAAAAAAAMwAAAAAAAAAAAAAAMwAAAAAAAAA1AAAAAAAAAAAAAABMAAAAAAAAAEwAAAAAAAAAAgAAAAkJMgAAAAAAAAAyAAAAAAAAAAEAAAAJMgAAAAAAAAA0AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMQAAAAAAAAAxAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					40,
+					1,
+					"insert",
+					{
+						"characters": "to:"
+					},
+					"AwAAADQAAAAAAAAANQAAAAAAAAAAAAAANQAAAAAAAAA2AAAAAAAAAAAAAAA2AAAAAAAAADcAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANAAAAAAAAAA0AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					41,
+					1,
+					"insert",
+					{
+						"characters": " str"
+					},
+					"BAAAADcAAAAAAAAAOAAAAAAAAAAAAAAAOAAAAAAAAAA5AAAAAAAAAAAAAAA5AAAAAAAAADoAAAAAAAAAAAAAADoAAAAAAAAAOwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANwAAAAAAAAA3AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					42,
+					3,
+					"left_delete",
+					null,
+					"AwAAADoAAAAAAAAAOgAAAAAAAAABAAAAcjkAAAAAAAAAOQAAAAAAAAABAAAAdDgAAAAAAAAAOAAAAAAAAAABAAAAcw",
+					"AQAAAAAAAAABAAAAOwAAAAAAAAA7AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					43,
+					1,
+					"insert",
+					{
+						"characters": "strimng"
+					},
+					"BwAAADgAAAAAAAAAOQAAAAAAAAAAAAAAOQAAAAAAAAA6AAAAAAAAAAAAAAA6AAAAAAAAADsAAAAAAAAAAAAAADsAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAAA9AAAAAAAAAAAAAAA9AAAAAAAAAD4AAAAAAAAAAAAAAD4AAAAAAAAAPwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOAAAAAAAAAA4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					44,
+					3,
+					"left_delete",
+					null,
+					"AwAAAD4AAAAAAAAAPgAAAAAAAAABAAAAZz0AAAAAAAAAPQAAAAAAAAABAAAAbjwAAAAAAAAAPAAAAAAAAAABAAAAbQ",
+					"AQAAAAAAAAABAAAAPwAAAAAAAAA/AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					45,
+					1,
+					"insert",
+					{
+						"characters": "bng"
+					},
+					"AwAAADwAAAAAAAAAPQAAAAAAAAAAAAAAPQAAAAAAAAA+AAAAAAAAAAAAAAA+AAAAAAAAAD8AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPAAAAAAAAAA8AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					46,
+					3,
+					"left_delete",
+					null,
+					"AwAAAD4AAAAAAAAAPgAAAAAAAAABAAAAZz0AAAAAAAAAPQAAAAAAAAABAAAAbjwAAAAAAAAAPAAAAAAAAAABAAAAYg",
+					"AQAAAAAAAAABAAAAPwAAAAAAAAA/AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					47,
+					1,
+					"insert",
+					{
+						"characters": "ng"
+					},
+					"AgAAADwAAAAAAAAAPQAAAAAAAAAAAAAAPQAAAAAAAAA+AAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPAAAAAAAAAA8AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					48,
+					1,
+					"insert_snippet",
+					{
+						"contents": "[$0]"
+					},
+					"AQAAAD4AAAAAAAAAQAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPgAAAAAAAAA+AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					50,
+					1,
+					"insert",
+					{
+						"characters": ","
+					},
+					"AQAAAEAAAAAAAAAAQQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					51,
+					1,
+					"insert",
+					{
+						"characters": "\nsubject:"
+					},
+					"CQAAAEEAAAAAAAAARAAAAAAAAAAAAAAARAAAAAAAAABFAAAAAAAAAAAAAABFAAAAAAAAAEYAAAAAAAAAAAAAAEYAAAAAAAAARwAAAAAAAAAAAAAARwAAAAAAAABIAAAAAAAAAAAAAABIAAAAAAAAAEkAAAAAAAAAAAAAAEkAAAAAAAAASgAAAAAAAAAAAAAASgAAAAAAAABLAAAAAAAAAAAAAABLAAAAAAAAAEwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAQQAAAAAAAABBAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					52,
+					1,
+					"insert",
+					{
+						"characters": " string,"
+					},
+					"CAAAAEwAAAAAAAAATQAAAAAAAAAAAAAATQAAAAAAAABOAAAAAAAAAAAAAABOAAAAAAAAAE8AAAAAAAAAAAAAAE8AAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAAABRAAAAAAAAAAAAAABRAAAAAAAAAFIAAAAAAAAAAAAAAFIAAAAAAAAAUwAAAAAAAAAAAAAAUwAAAAAAAABUAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAATAAAAAAAAABMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					53,
+					1,
+					"insert",
+					{
+						"characters": "\nbody:"
+					},
+					"BgAAAFQAAAAAAAAAVwAAAAAAAAAAAAAAVwAAAAAAAABYAAAAAAAAAAAAAABYAAAAAAAAAFkAAAAAAAAAAAAAAFkAAAAAAAAAWgAAAAAAAAAAAAAAWgAAAAAAAABbAAAAAAAAAAAAAABbAAAAAAAAAFwAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAVAAAAAAAAABUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					54,
+					1,
+					"insert",
+					{
+						"characters": " string,"
+					},
+					"CAAAAFwAAAAAAAAAXQAAAAAAAAAAAAAAXQAAAAAAAABeAAAAAAAAAAAAAABeAAAAAAAAAF8AAAAAAAAAAAAAAF8AAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABhAAAAAAAAAAAAAABhAAAAAAAAAGIAAAAAAAAAAAAAAGIAAAAAAAAAYwAAAAAAAAAAAAAAYwAAAAAAAABkAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAXAAAAAAAAABcAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					58,
+					1,
+					"insert",
+					{
+						"characters": "params:"
+					},
+					"BwAAADAAAAAAAAAAMQAAAAAAAAAAAAAAMQAAAAAAAAAyAAAAAAAAAAAAAAAyAAAAAAAAADMAAAAAAAAAAAAAADMAAAAAAAAANAAAAAAAAAAAAAAANAAAAAAAAAA1AAAAAAAAAAAAAAA1AAAAAAAAADYAAAAAAAAAAAAAADYAAAAAAAAANwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMAAAAAAAAAAwAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					59,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAADcAAAAAAAAAOAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAANwAAAAAAAAA3AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					61,
+					1,
+					"reindent",
+					null,
+					"AQAAAIUAAAAAAAAAhwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAhQAAAAAAAACFAAAAAAAAAAAAAAAAAGdA"
+				],
+				[
+					62,
+					1,
+					"insert",
+					{
+						"characters": "c"
+					},
+					"AQAAAIcAAAAAAAAAiAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAhwAAAAAAAACHAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					63,
+					1,
+					"copilot_accept_completion",
+					null,
+					"AgAAAIUAAAAAAAAAhQAAAAAAAAADAAAACQljhQAAAAAAAAAwAQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAiAAAAAAAAACIAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					66,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAsBAAAAAAAACwEAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAADAEAAAAAAAAMAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					67,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAAAsBAAAAAAAADAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACwEAAAAAAAALAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					69,
+					1,
+					"left_delete",
+					null,
+					"AQAAABEBAAAAAAAAEQEAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAEgEAAAAAAAASAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					70,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAABEBAAAAAAAAEgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAEQEAAAAAAAARAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					73,
+					1,
+					"left_delete",
+					null,
+					"AQAAAOkAAAAAAAAA6QAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAA6gAAAAAAAADqAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					74,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAAOkAAAAAAAAA6gAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA6QAAAAAAAADpAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					76,
+					1,
+					"left_delete",
+					null,
+					"AQAAAOAAAAAAAAAA4AAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAA4QAAAAAAAADhAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					77,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAAOAAAAAAAAAA4QAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA4AAAAAAAAADgAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					85,
+					1,
+					"left_delete",
+					null,
+					"AQAAALQAAAAAAAAAtAAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAtQAAAAAAAAC1AAAAAAAAAAAAAAAAAGVA"
+				],
+				[
+					86,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAALQAAAAAAAAAtQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAtAAAAAAAAAC0AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					88,
+					1,
+					"left_delete",
+					null,
+					"AQAAALgAAAAAAAAAuAAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAuQAAAAAAAAC5AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					89,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAALgAAAAAAAAAuQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAuAAAAAAAAAC4AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					92,
+					1,
+					"left_delete",
+					null,
+					"AQAAAJMAAAAAAAAAkwAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAlAAAAAAAAACUAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					93,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAAJMAAAAAAAAAlAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAkwAAAAAAAACTAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					97,
+					1,
+					"left_delete",
+					null,
+					"AQAAAKIAAAAAAAAAogAAAAAAAAABAAAAJw",
+					"AQAAAAAAAAABAAAAowAAAAAAAACjAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					98,
+					1,
+					"insert",
+					{
+						"characters": "`"
+					},
+					"AQAAAKIAAAAAAAAAowAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAogAAAAAAAACiAAAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"restar",
+				"LSP: Restart Server"
+			],
+			[
+				"set syntax typ",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"set syntax ty",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"syntax typ",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"rest",
+				"LSP: Restart Server"
+			],
+			[
+				"ren",
+				"File: Rename File"
+			],
+			[
+				"re",
+				"LSP: Rename"
+			],
+			[
+				"resta",
+				"LSP: Restart Server"
+			],
+			[
+				"syntax ty",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"rena",
+				"File: Rename File"
+			],
+			[
+				"renam",
+				"File: Rename File"
+			],
+			[
+				"restart",
+				"LSP: Restart Server"
+			],
+			[
+				"Renam",
+				"File: Rename File"
+			],
+			[
+				"rene",
+				"LSP: Rename"
+			],
+			[
+				"panel",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"rne",
+				"LSP: Rename"
+			],
+			[
+				"rename f",
+				"File: Rename File"
+			],
+			[
+				"rna",
+				"File: Rename File"
+			],
+			[
+				"rename",
+				"LSP: Rename"
+			],
+			[
+				"syntax t",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"import",
+				"LSP-typescript: Organize Imports"
+			],
+			[
+				"qu",
+				"SublimeLinter: Quick Action"
+			],
+			[
+				"lsp-t",
+				"Preferences: LSP-typescript Settings"
+			],
+			[
+				"renamef",
+				"File: Rename File"
+			],
+			[
+				"renamf",
+				"File: Rename File"
+			],
+			[
+				"Ren",
+				"LSP: Rename"
+			],
+			[
+				"pan",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"pane",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"rea",
+				"File: Rename File"
+			],
+			[
+				"restart ls",
+				"LSP: Restart Server"
+			],
+			[
+				"LSP-t",
+				"Preferences: LSP-typescript Settings"
+			],
+			[
+				"organ",
+				"LSP-typescript: Organize Imports"
+			],
+			[
+				"renm",
+				"File: Rename File"
+			],
+			[
+				"rn",
+				"LSP: Rename"
+			],
+			[
+				"rean",
+				"File: Rename File"
+			],
+			[
+				"reanm",
+				"File: Rename File"
+			],
+			[
+				"reanmf",
+				"File: Rename File"
+			],
+			[
+				"renamef ",
+				"File: Rename File"
+			],
+			[
+				"Rename f",
+				"File: Rename File"
+			],
+			[
+				"Syntax Ha",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"syntax ha",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"syntax h",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"syntax han",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"REn",
+				"LSP: Rename"
+			],
+			[
+				"restart ",
+				"LSP: Restart Server"
+			],
+			[
+				"complet",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"get comp",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"synt",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"syntax",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"comp",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"key",
+				"Preferences: Key Bindings"
+			],
+			[
+				"keybin",
+				"Preferences: Key Bindings"
+			],
+			[
+				"reanmef",
+				"File: Rename File"
+			],
+			[
+				"compl",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"copilot",
+				"Copilot: Sign In"
+			],
+			[
+				"copil",
+				"Copilot: Sign In"
+			],
+			[
+				"copilt",
+				"Copilot: Sign In"
+			],
+			[
+				"update",
+				"Help: Check for Updates"
+			],
+			[
+				"syntaxh",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"reame",
+				"LSP: Rename"
+			],
+			[
+				"renem",
+				"LSP: Rename"
+			],
+			[
+				"rnem",
+				"LSP: Rename"
+			],
+			[
+				"rneam",
+				"LSP: Rename"
+			],
+			[
+				"renma",
+				"File: Rename File"
+			],
+			[
+				"renaemf",
+				"File: Rename File"
+			],
+			[
+				"restaer",
+				"LSP: Restart Server"
+			],
+			[
+				"res",
+				"LSP: Restart Server"
+			],
+			[
+				"rester",
+				"LSP: Restart Server"
+			],
+			[
+				"restart t",
+				"LSP: Restart Server"
+			],
+			[
+				"REN",
+				"LSP: Rename"
+			],
+			[
+				"renmaef",
+				"File: Rename File"
+			],
+			[
+				"renmae",
+				"File: Rename File"
+			],
+			[
+				"renamfe",
+				"File: Rename File"
+			],
+			[
+				"r",
+				"LSP: Rename"
+			],
+			[
+				"renfm",
+				"File: Rename File"
+			],
+			[
+				"fix",
+				"Copilot: Fix This"
+			],
+			[
+				"Copilot",
+				"Copilot: Fix This"
+			],
+			[
+				"syntax js",
+				"Set Syntax: JSON"
+			],
+			[
+				"set syntax ha",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"renmef",
+				"File: Rename File"
+			],
+			[
+				"renamefe",
+				"File: Rename File"
+			],
+			[
+				"set syntax typesc",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"set syny",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"enamf",
+				"File: Rename File"
+			],
+			[
+				"synta",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"renaem",
+				"File: Rename File"
+			],
+			[
+				"panel c",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"rename ",
+				"LSP: Rename"
+			],
+			[
+				"rename fi",
+				"File: Rename File"
+			],
+			[
+				"syntax hand",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"rneame",
+				"LSP: Rename"
+			],
+			[
+				"rename fil",
+				"Rename File"
+			],
+			[
+				"reinde",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"inde",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"handle",
+				"Set Syntax: Handlebars"
+			],
+			[
+				"User",
+				"Package Control: User CA bundle"
+			],
+			[
+				"restear",
+				"LSP: Restart Server"
+			],
+			[
+				"restart l",
+				"LSP: Restart Server"
+			],
+			[
+				"rename file",
+				"Rename File"
+			],
+			[
+				"lsp res",
+				"LSP: Restart Server"
+			],
+			[
+				"types",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"renam f",
+				"Rename File"
+			],
+			[
+				"lsp rest",
+				"LSP: Restart Server"
+			],
+			[
+				"set syntaxh ",
+				"Set Syntax: HTML"
+			],
+			[
+				"set syntax ja",
+				"Set Syntax: JavaScript"
+			],
+			[
+				"renam fi",
+				"Rename File"
+			],
+			[
+				"renam file",
+				"Rename File"
+			],
+			[
+				"syntax ts",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"restarr",
+				"LSP: Restart Server"
+			],
+			[
+				"type",
+				"Set Syntax: TypeScript"
+			],
+			[
+				"restra",
+				"LSP: Restart Server"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"renamefi",
+				"Rename File"
+			],
+			[
+				"remove pa",
+				"Package Control: Remove Package"
+			],
+			[
+				"install pack",
+				"Package Control: Install Package"
+			],
+			[
+				"install ",
+				"Package Control: Install Package"
+			],
+			[
+				"cop",
+				"Copilot: Check Status"
+			],
+			[
+				"lsp sett",
+				"Preferences: LSP Settings"
+			],
+			[
+				"removep",
+				"Package Control: Remove Package"
+			],
+			[
+				"instl",
+				"Package Control: Install Package"
+			],
+			[
+				"remove",
+				"Package Control: Remove Package"
+			],
+			[
+				"packagerem",
+				"Package Control: Remove Package"
+			],
+			[
+				"install a",
+				"Package Control: Install Package"
+			],
+			[
+				"inst",
+				"Package Control: Install Package"
+			],
+			[
+				"instal",
+				"Install Package Control"
+			],
+			[
+				"select theme",
+				"UI: Select Color Scheme"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 124.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/Users/josh/Documents/repositories/go-corporation",
+		"/Users/josh/Documents/repositories/go-corporation/test"
+	],
+	"file_history":
+	[
+		"/Users/josh/Documents/repositories/go-corporation/go-corporation.sublime-project",
+		"/Users/josh/Documents/repositories/go-corporation/src/core/App.ts",
+		"/Users/josh/Documents/repositories/go-corporation/tsconfig.json",
+		"/Users/josh/Documents/repositories/go-corporation/jest.config.js",
+		"/Users/josh/Documents/repositories/go-corporation/test/util/TestApp.ts",
+		"/Users/josh/Documents/repositories/go-corporation/test/util/TestServiceContainer.ts",
+		"/Users/josh/Documents/repositories/go-corporation/src/core/ServiceContainer.ts",
+		"/Users/josh/Documents/repositories/go-corporation/test/tsconfig.json",
+		"/Users/josh/Documents/repositories/go-corporation/package.json",
+		"/Users/josh/Documents/repositories/locum/functions/package.json",
+		"/Users/josh/Documents/repositories/go-corporation/gulpfile.ts",
+		"/Users/josh/Documents/repositories/go-corporation/src/app.ts",
+		"/Users/josh/Documents/repositories/go-corporation/src/main.ts",
+		"/Users/josh/Documents/repositories/go-corporation/.gitignore",
+		"/Users/josh/Documents/repositories/go-corporation/ts-config.json",
+		"/Users/josh/Documents/repositories/go-corporation/src/index.html",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/tasks/controllers/ReviewIDTaskWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/tasks/get_controller_for_this_admin_task_type.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/admin/tasks/complete/CompleteReviewIDUploadTaskTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/work_ready/identification/approve_id_upload.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/placements/confirm/ConfirmPlacementWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/devices/meta_conversions/meta/MetaConversionsService.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_update_medical_job_preferences_meta_conversion_event.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/credentials/my_details/job_preferences/JobPreferencesWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/my_details/job_preferences/submit/SubmitJobPreferencesTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_placement_confirmed_meta_conversion_event.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/TestHttpController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/entities/user/User.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/placements/PlacementsWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/credentials/my_details/intentions/IntentionsWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_placement_accepted_meta_conversion_event.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_set_locum_intent_meta_conversion_event.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/HttpController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/@types/express-session/index.d.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/profession/ProfessionWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/professions/choose_profession/UpdateProfessionTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/login/LoginTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/signup/SignupTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/.env.test",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/entities/user/UserIntentions.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/unit/devices/meta_conversions/meta/send_meta_conversion_event.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/index.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/misc/get_request_ip_address.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/inbound_candidates/InboundCandidatesWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/DeviceContainer.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/timesheets/render/default/render_timesheet_onto_default_template.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/timesheets/render/RenderTimesheetWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/credentials/extras/payroll_settings/generate_tax_file_number_declaration_pdf.ts",
+		"/Users/josh/Documents/repositories/locum/functions/.env.dev",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/placements/timesheets/generate_timesheet_pdf_from_timesheet_data.ts",
+		"/Users/josh/Documents/repositories/locum/functions/.env.prod",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/TestDeviceContainer.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/devices/meta_conversions/MetaConversionsService.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/credentials/apply_ready/references/ReferencesWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/credentials/apply_ready/references/StoreReference.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/meta/create_audience_from_users.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/meta/create_meta_custom_audience_from_users.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/dashboard/admin/users/list.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/users/AdminUsersWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/users/list/ListUsersWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/candidates/cache/get_cached_candidates_list.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/dashboard/admin/active_candidates/list.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/admin/inbound_candidates/view_inbound_candidates.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/view_models/UserViewModel.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/dashboard/admin/inbound_candidates/list.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/admin/users/details/update/UpdateUserNotesTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/credentials/apply_ready/curriculum_vitae/CurriculumVitaeWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/eligibility/UpdateAHPRAEligibilityTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/InboundCareerGoalsWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/UpdateInboundCareerGoalsTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/update_inbound_career_goals.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/admin/inbound_candidates/get_inbound_candidates.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/plans_to_move/UpdatePlansToMoveTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/util/expect_link_in_sidebar.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/widgets/intentions/UpdateIntentionsTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/admin/inbound_candidates/ViewInboundCandidatesTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/navigation/build_admin_subheadings.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/AdminWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/navigation/build_navigation_config.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/DashboardWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/partials/dashboard/admin/sidebar.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/background_tasks/execute_campaigns/ExecuteCampaignsTask.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/core/BackgroundTasks.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/credentials/apply_ready/onboarding_call/get_onboarding_call_link.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/apply_ready/onboarding_call/view/view_onboarding_call_page.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/devices/evo_vms/EvoVMS.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/analyse_orders.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/devices/text_message/twilio/TwilioMessageService.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/calculate_concurrent_placements.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/background_tasks/manage_placements/ManagePlacementsTask.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/admin/tasks/send_recruitment_invoices_for_placement/create_task_to_send_recruitment_invoices_for_placement.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/background_tasks/publish_kpis/PublishKPIsTask.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/devices/email/gmail/GmailService.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/unit/devices/email/gmail/can_send_email.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/placements/create/qualify_application/application_hurdles/minimum_references_application_hurdle.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/dashboard/placements/qualify/application_hurdles/apply_ready.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/placements/create/qualify_application/application_hurdles/apply_ready_application_hurdle.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/placements/qualify/PlacementApplicationWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/dashboard/placements/qualify/application_hurdles/minimum_references.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/placements/create/qualify_application/QualifyPlacementApplicationTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/devices/email_tracking/gmail_tracking/GmailTrackingService.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/campaigns/process_email_tracking_event/process_email_tracking_event.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/webhooks/gmail/email_tracking/GmailTrackingWebhookController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/signup/SignupWebController.ts",
+		"/Users/josh/Documents/repositories/locum/functions/cypress/e2e/dashboard/admin/enquiries/dismiss_enquiries.cy.ts",
+		"/Users/josh/Documents/repositories/locum/functions/cypress/e2e/dashboard/admin/enquiries/pluck_enquiries.cy.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/dashboard/admin/enquiries/list.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/controllers/http/web/dashboard/admin/enquiries/EnquiriesWebController.ts",
+		"/Users/josh/Documents/repositories/locum/public/css/style_v1.css",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/util/expect_success_message.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/views/partials/dashboard/placements/shift-editor-2.handlebars",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/campaigns/pluck_enquiries/pluck_enquiries.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/campaigns/pluck_enquiries/create_campaign_to_pluck_enquiries.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/admin/enquiries/pluck_enquiries/pluck_enquiries.test.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/entities/campaign/CampaignType.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/tas_health/calculate_presentations_made_to_tasmania_health.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/tas_health/calculate_orders_received_from_tasmania_health.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/tas_health/get_tasmanian_hospitals.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/export_placement_reviews.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/tas_health/calculate_presentations_made_to_tasmania_health.1.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/view_models/JobViewModel.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/scripts/data/tas_health/orders_received_from_tasmania_health.ts",
+		"/Users/josh/Documents/repositories/locum/functions/test/in_memory/feature/controllers/http/web/dashboard/admin/enquiries/pluck_enquiries/PluckEnquiriesTestWebRequest.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/interfaces/email_tracking/EmailTrackingService.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/admin/users/correspondence/save_user_correspondence.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/entities/enquiry/Enquiry.ts",
+		"/Users/josh/Documents/repositories/locum/functions/src/modern/core/usecases/campaigns/process_email_tracking_event/create_campaign_to_process_email_tracking_event.ts"
+	],
+	"find":
+	{
+		"height": 38.0
+	},
+	"find_in_files":
+	{
+		"height": 101.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": true,
+		"find_history":
+		[
+			"moduleDi"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "src/main.ts",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 412,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								412,
+								412
+							]
+						],
+						"settings":
+						{
+							"auto_complete_triggers":
+							[
+								{
+									"characters": "<",
+									"selector": "text.html, text.xml"
+								},
+								{
+									"rhs_empty": true,
+									"selector": "punctuation.accessor"
+								},
+								{
+									"characters": ".\"'/@<",
+									"selector": "meta.tag, source - comment - string.quoted.double.block - string.quoted.single.block - string.unquoted.heredoc",
+									"server": "LSP-typescript"
+								}
+							],
+							"copilot.completion._is_modified": false,
+							"copilot.completion._is_saving": false,
+							"copilot.completion.completion_index": 0,
+							"copilot.completion.completion_style": "popup",
+							"copilot.completion.completions":
+							[
+								{
+									"displayText": ";",
+									"docVersion": 321,
+									"point": 328,
+									"position":
+									{
+										"character": 37,
+										"line": 10
+									},
+									"range":
+									{
+										"end":
+										{
+											"character": 38,
+											"line": 10
+										},
+										"start":
+										{
+											"character": 0,
+											"line": 10
+										}
+									},
+									"region":
+									[
+										291,
+										329
+									],
+									"text": "const port = process.env.PORT || 3000;",
+									"uuid": "ef11c264-5f3b-451f-9b92-cd8bcb943377"
+								}
+							],
+							"copilot.completion.is_visible": false,
+							"copilot.completion.is_visible_panel_completions": false,
+							"copilot.completion.is_waiting_completion": false,
+							"copilot.completion.is_waiting_panel_completions": false,
+							"copilot.completion.original_layout": null,
+							"lsp_active": true,
+							"lsp_uri": "file:///Users/josh/Documents/repositories/go-corporation/src/main.ts",
+							"show_definitions": false,
+							"syntax": "Packages/JavaScript/TypeScript.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "test/features/make_order.test.ts",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 504,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								504,
+								504
+							]
+						],
+						"settings":
+						{
+							"auto_complete_triggers":
+							[
+								{
+									"characters": "<",
+									"selector": "text.html, text.xml"
+								},
+								{
+									"rhs_empty": true,
+									"selector": "punctuation.accessor"
+								},
+								{
+									"characters": ".\"'/@<",
+									"selector": "meta.tag, source - comment - string.quoted.double.block - string.quoted.single.block - string.unquoted.heredoc",
+									"server": "LSP-typescript"
+								}
+							],
+							"copilot.completion._is_modified": false,
+							"copilot.completion._is_saving": false,
+							"copilot.completion.completion_index": 0,
+							"copilot.completion.completion_style": "popup",
+							"copilot.completion.completions":
+							[
+								{
+									"displayText": "`);",
+									"docVersion": 482,
+									"point": 456,
+									"position":
+									{
+										"character": 46,
+										"line": 14
+									},
+									"range":
+									{
+										"end":
+										{
+											"character": 48,
+											"line": 14
+										},
+										"start":
+										{
+											"character": 0,
+											"line": 14
+										}
+									},
+									"region":
+									[
+										410,
+										458
+									],
+									"text": "\texpect(html(`h1`).text()).toBe(`Make an order`);",
+									"uuid": "e1758d05-7c5c-431d-ada9-93c4a6f0a59a"
+								}
+							],
+							"copilot.completion.is_visible": false,
+							"copilot.completion.is_visible_panel_completions": false,
+							"copilot.completion.is_waiting_completion": false,
+							"copilot.completion.is_waiting_panel_completions": false,
+							"copilot.completion.original_layout": null,
+							"lsp_active": true,
+							"lsp_uri": "file:///Users/josh/Documents/repositories/go-corporation/test/features/make_order.test.ts",
+							"show_definitions": false,
+							"syntax": "Packages/JavaScript/TypeScript.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "src/services/email/ConsoleEmailService.ts",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 309,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								209,
+								209
+							]
+						],
+						"settings":
+						{
+							"auto_complete_triggers":
+							[
+								{
+									"characters": "<",
+									"selector": "text.html, text.xml"
+								},
+								{
+									"rhs_empty": true,
+									"selector": "punctuation.accessor"
+								},
+								{
+									"characters": ".\"'/@<",
+									"selector": "meta.tag, source - comment - string.quoted.double.block - string.quoted.single.block - string.unquoted.heredoc",
+									"server": "LSP-typescript"
+								}
+							],
+							"copilot.completion._is_modified": false,
+							"copilot.completion._is_saving": false,
+							"copilot.completion.completion_index": 0,
+							"copilot.completion.completion_style": "popup",
+							"copilot.completion.completions":
+							[
+								{
+									"displayText": ");",
+									"docVersion": 188,
+									"point": 163,
+									"position":
+									{
+										"character": 30,
+										"line": 7
+									},
+									"range":
+									{
+										"end":
+										{
+											"character": 32,
+											"line": 7
+										},
+										"start":
+										{
+											"character": 0,
+											"line": 7
+										}
+									},
+									"region":
+									[
+										133,
+										165
+									],
+									"text": "\t\tconsole.log(`Sending email:`);",
+									"uuid": "2213b8b5-9bd0-49fa-8c34-5eec0e4785e0"
+								}
+							],
+							"copilot.completion.is_visible": false,
+							"copilot.completion.is_visible_panel_completions": false,
+							"copilot.completion.is_waiting_completion": false,
+							"copilot.completion.is_waiting_panel_completions": false,
+							"copilot.completion.original_layout": null,
+							"lsp_active": true,
+							"lsp_uri": "file:///Users/josh/Documents/repositories/go-corporation/src/services/email/ConsoleEmailService.ts",
+							"show_definitions": false,
+							"syntax": "Packages/JavaScript/TypeScript.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 26.0
+	},
+	"input":
+	{
+		"height": 42.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.LSP Log Panel":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.SublimeLinter":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.SublimeLinter Messages":
+	{
+		"height": 126.0
+	},
+	"output.diagnostics":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups-dummy":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.rename":
+	{
+		"height": 124.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "go-corporation.sublime-project",
+	"replace":
+	{
+		"height": 48.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"Service",
+				"src/core/ServiceContainer.ts"
+			],
+			[
+				"get_admin_task_type",
+				"functions/src/modern/controllers/http/web/dashboard/admin/tasks/get_controller_for_this_admin_task_type.ts"
+			],
+			[
+				"ReviewIDU",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/admin/tasks/complete/CompleteReviewIDUploadTaskTestWebRequest.ts"
+			],
+			[
+				"ApproveIDUplad",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/work_ready/identification/approve_id_upload.test.ts"
+			],
+			[
+				"package.",
+				"functions/package.json"
+			],
+			[
+				"ConfirmPlace",
+				"functions/src/modern/controllers/http/web/dashboard/placements/confirm/ConfirmPlacementWebController.ts"
+			],
+			[
+				"MeatCo",
+				"functions/src/modern/devices/meta_conversions/meta/MetaConversionsService.ts"
+			],
+			[
+				"JobPrefere",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/job_preferences/JobPreferencesWebController.ts"
+			],
+			[
+				"submitjob",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/my_details/job_preferences/submit/SubmitJobPreferencesTestWebRequest.ts"
+			],
+			[
+				"send_update_",
+				"functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_update_medical_job_preferences_meta_conversion_event.test.ts"
+			],
+			[
+				"JobPr",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/job_preferences/JobPreferencesWebController.ts"
+			],
+			[
+				"metaco",
+				"functions/src/modern/devices/meta_conversions/meta/MetaConversionsService.ts"
+			],
+			[
+				"ConfirmPl",
+				"functions/src/modern/controllers/http/web/dashboard/placements/confirm/ConfirmPlacementWebController.ts"
+			],
+			[
+				"JobPre",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/job_preferences/JobPreferencesWebController.ts"
+			],
+			[
+				"confrmplace",
+				"functions/src/modern/controllers/http/web/dashboard/placements/confirm/ConfirmPlacementWebController.ts"
+			],
+			[
+				"send_placement_confirmed",
+				"functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_placement_confirmed_meta_conversion_event.test.ts"
+			],
+			[
+				"MetaC",
+				"functions/src/modern/devices/meta_conversions/meta/MetaConversionsService.ts"
+			],
+			[
+				"Submitjob",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/my_details/job_preferences/submit/SubmitJobPreferencesTestWebRequest.ts"
+			],
+			[
+				"MetaCon",
+				"functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts"
+			],
+			[
+				"TestHT",
+				"functions/test/in_memory/feature/controllers/http/TestHttpController.ts"
+			],
+			[
+				"JobPrefer",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/job_preferences/JobPreferencesWebController.ts"
+			],
+			[
+				"MetaConv",
+				"functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts"
+			],
+			[
+				"User",
+				"functions/src/modern/core/entities/user/User.ts"
+			],
+			[
+				"MetaCo",
+				"functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts"
+			],
+			[
+				"PlacementsWe",
+				"functions/src/modern/controllers/http/web/dashboard/placements/PlacementsWebController.ts"
+			],
+			[
+				"Intentionswe",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/intentions/IntentionsWebController.ts"
+			],
+			[
+				"TestH",
+				"functions/test/in_memory/feature/controllers/http/TestHttpController.ts"
+			],
+			[
+				"send_set",
+				"functions/test/in_memory/feature/controllers/http/web/misc/meta_conversions/send_set_locum_intent_meta_conversion_event.test.ts"
+			],
+			[
+				"Http",
+				"functions/src/modern/controllers/http/HttpController.ts"
+			],
+			[
+				"ProfessioNWeb",
+				"functions/src/modern/controllers/http/web/dashboard/profession/ProfessionWebController.ts"
+			],
+			[
+				"UpdatePr",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/professions/choose_profession/UpdateProfessionTestWebRequest.ts"
+			],
+			[
+				"LoginTest",
+				"functions/test/in_memory/feature/controllers/http/web/login/LoginTestWebRequest.ts"
+			],
+			[
+				"signuptest",
+				"functions/test/in_memory/feature/controllers/http/web/signup/SignupTestWebRequest.ts"
+			],
+			[
+				"SignupTest",
+				"functions/test/in_memory/feature/controllers/http/web/signup/SignupTestWebRequest.ts"
+			],
+			[
+				"TestHt",
+				"functions/test/in_memory/feature/controllers/http/TestHttpController.ts"
+			],
+			[
+				".env",
+				"functions/.env.test"
+			],
+			[
+				"HttpC",
+				"functions/src/modern/controllers/http/HttpController.ts"
+			],
+			[
+				"UserInt",
+				"functions/src/modern/core/entities/user/UserIntentions.ts"
+			],
+			[
+				"Intentionsw",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/intentions/IntentionsWebController.ts"
+			],
+			[
+				"send_meta",
+				"functions/test/in_memory/unit/devices/meta_conversions/meta/send_meta_conversion_event.test.ts"
+			],
+			[
+				"Metaconve",
+				"functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts"
+			],
+			[
+				"deviceC",
+				"functions/src/modern/core/DeviceContainer.ts"
+			],
+			[
+				"index",
+				"functions/src/index.ts"
+			],
+			[
+				"InboundCandi",
+				"functions/src/modern/controllers/http/web/dashboard/admin/inbound_candidates/InboundCandidatesWebController.ts"
+			],
+			[
+				"packa",
+				"functions/package.json"
+			],
+			[
+				".env.",
+				"functions/.env.dev"
+			],
+			[
+				"RednerTime",
+				"functions/src/modern/controllers/http/web/dashboard/timesheets/render/RenderTimesheetWebController.ts"
+			],
+			[
+				"generate_timesh",
+				"functions/src/modern/core/usecases/placements/timesheets/generate_timesheet_pdf_from_timesheet_data.ts"
+			],
+			[
+				"generate_tfn_",
+				"functions/src/modern/core/usecases/credentials/extras/payroll_settings/generate_tax_file_number_declaration_pdf.ts"
+			],
+			[
+				"ENV.TE",
+				"functions/.env.test"
+			],
+			[
+				".env.tes",
+				"functions/.env.test"
+			],
+			[
+				".env.pr",
+				"functions/.env.prod"
+			],
+			[
+				".env.test",
+				"functions/.env.test"
+			],
+			[
+				"TestDecv",
+				"functions/test/in_memory/feature/TestDeviceContainer.ts"
+			],
+			[
+				"Device",
+				"functions/src/modern/core/DeviceContainer.ts"
+			],
+			[
+				"TestDe",
+				"functions/test/in_memory/feature/TestDeviceContainer.ts"
+			],
+			[
+				"MetacO",
+				"functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts"
+			],
+			[
+				"MetacOn",
+				"functions/src/modern/devices/meta_conversions/meta/MetaConversionsService.ts"
+			],
+			[
+				"metaCo",
+				"functions/src/modern/core/interfaces/meta_conversions/MetaConversionsAPIInterface.ts"
+			],
+			[
+				"JobPreferences",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/my_details/job_preferences/JobPreferencesWebController.ts"
+			],
+			[
+				"StoreRe",
+				"functions/src/modern/core/usecases/credentials/apply_ready/references/StoreReference.ts"
+			],
+			[
+				"StoreRefe",
+				"functions/src/modern/core/usecases/credentials/apply_ready/references/StoreReference.ts"
+			],
+			[
+				"ReferencesWebCo",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/apply_ready/references/ReferencesWebController.ts"
+			],
+			[
+				".env.de",
+				"functions/.env.dev"
+			],
+			[
+				".envpr",
+				"functions/.env.prod"
+			],
+			[
+				".env.dev",
+				"functions/.env.dev"
+			],
+			[
+				".env.d",
+				"functions/.env.dev"
+			],
+			[
+				".envprod",
+				"functions/.env.prod"
+			],
+			[
+				"env.pr",
+				"functions/.env.prod"
+			],
+			[
+				"AdminUsers",
+				"functions/src/modern/controllers/http/web/dashboard/admin/users/AdminUsersWebController.ts"
+			],
+			[
+				"users/list",
+				"functions/src/views/dashboard/admin/users/list.handlebars"
+			],
+			[
+				"candidates/list",
+				"functions/src/views/dashboard/admin/active_candidates/list.handlebars"
+			],
+			[
+				"UpdateUser",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/admin/users/details/update/UpdateUserNotesTestWebRequest.ts"
+			],
+			[
+				"CVWe",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/apply_ready/curriculum_vitae/CurriculumVitaeWebController.ts"
+			],
+			[
+				"UpdateAHPRA",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/eligibility/UpdateAHPRAEligibilityTestWebRequest.ts"
+			],
+			[
+				"InboundCaree",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/InboundCareerGoalsWebController.ts"
+			],
+			[
+				"UpdateInb",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/UpdateInboundCareerGoalsTestWebRequest.ts"
+			],
+			[
+				"update_inbound_",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/update_inbound_career_goals.test.ts"
+			],
+			[
+				"UpdateinboundCare",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/UpdateInboundCareerGoalsTestWebRequest.ts"
+			],
+			[
+				"update_inbound",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/update_inbound_career_goals.test.ts"
+			],
+			[
+				"InboundCa",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/InboundCareerGoalsWebController.ts"
+			],
+			[
+				"InboundCae",
+				"functions/src/modern/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/InboundCareerGoalsWebController.ts"
+			],
+			[
+				"UpdateInbound",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/UpdateInboundCareerGoalsTestWebRequest.ts"
+			],
+			[
+				"User.",
+				"functions/src/modern/core/entities/user/User.ts"
+			],
+			[
+				"Updateinbo",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/inbound_career_goals/UpdateInboundCareerGoalsTestWebRequest.ts"
+			],
+			[
+				"UpdateP",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/plans_to_move/UpdatePlansToMoveTestWebRequest.ts"
+			],
+			[
+				"UpdatePla",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/plans_to_move/UpdatePlansToMoveTestWebRequest.ts"
+			],
+			[
+				"UpdatePlan",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/inbound_portal/widgets/plans_to_move/UpdatePlansToMoveTestWebRequest.ts"
+			],
+			[
+				"UserV",
+				"functions/src/modern/view_models/UserViewModel.ts"
+			],
+			[
+				"Userview",
+				"functions/src/modern/view_models/UserViewModel.ts"
+			],
+			[
+				"UpdateInte",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/widgets/intentions/UpdateIntentionsTestWebRequest.ts"
+			],
+			[
+				"ViewInbound",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/admin/inbound_candidates/ViewInboundCandidatesTestWebRequest.ts"
+			],
+			[
+				"AdminWeb",
+				"functions/src/modern/controllers/http/web/dashboard/admin/AdminWebController.ts"
+			],
+			[
+				"Dashboardweb",
+				"functions/src/modern/controllers/http/web/dashboard/DashboardWebController.ts"
+			],
+			[
+				"adminWeb",
+				"functions/src/modern/controllers/http/web/dashboard/admin/AdminWebController.ts"
+			],
+			[
+				"admin/side",
+				"functions/src/views/partials/dashboard/admin/sidebar.handlebars"
+			],
+			[
+				"TesthT",
+				"functions/test/in_memory/feature/controllers/http/TestHttpController.ts"
+			],
+			[
+				"Execute",
+				"functions/src/modern/background_tasks/execute_campaigns/ExecuteCampaignsTask.ts"
+			],
+			[
+				"Execut",
+				"functions/src/modern/background_tasks/execute_campaigns/ExecuteCampaignsTask.ts"
+			],
+			[
+				"Back",
+				"functions/src/core/BackgroundTasks.ts"
+			],
+			[
+				"view_onb",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/credentials/apply_ready/onboarding_call/view/view_onboarding_call_page.test.ts"
+			],
+			[
+				"get_onboar",
+				"functions/src/modern/core/usecases/credentials/apply_ready/onboarding_call/get_onboarding_call_link.ts"
+			],
+			[
+				"EVO",
+				"functions/src/modern/devices/evo_vms/EvoVMS.ts"
+			],
+			[
+				"index.",
+				"functions/src/index.ts"
+			],
+			[
+				"Twilo",
+				"functions/src/modern/devices/text_message/twilio/TwilioMessageService.ts"
+			],
+			[
+				"analy",
+				"functions/src/scripts/data/analyse_orders.ts"
+			],
+			[
+				"AdminuserWe",
+				"functions/src/modern/controllers/http/web/dashboard/admin/users/AdminUsersWebController.ts"
+			],
+			[
+				"managePlace",
+				"functions/src/modern/background_tasks/manage_placements/ManagePlacementsTask.ts"
+			],
+			[
+				"indx",
+				"functions/src/index.ts"
+			],
+			[
+				"Publishkp",
+				"functions/src/modern/background_tasks/publish_kpis/PublishKPIsTask.ts"
+			],
+			[
+				"Backg",
+				"functions/src/core/BackgroundTasks.ts"
+			],
+			[
+				"Gmail",
+				"functions/src/modern/devices/email/gmail/GmailService.ts"
+			],
+			[
+				"can_send",
+				"functions/test/in_memory/unit/devices/email/gmail/can_send_email.test.ts"
+			],
+			[
+				"testHT",
+				"functions/test/in_memory/feature/controllers/http/TestHttpController.ts"
+			],
+			[
+				"minimum_re",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/placements/create/qualify_application/application_hurdles/minimum_references_application_hurdle.test.ts"
+			],
+			[
+				"UserView",
+				"functions/src/modern/view_models/UserViewModel.ts"
+			],
+			[
+				"application_hurdles/min",
+				"functions/src/views/dashboard/placements/qualify/application_hurdles/minimum_references.handlebars"
+			],
+			[
+				"QualifyPlacement",
+				"functions/src/modern/controllers/http/web/dashboard/placements/qualify/PlacementApplicationWebController.ts"
+			],
+			[
+				"QualifyPlacementWe",
+				"functions/test/in_memory/feature/controllers/http/web/dashboard/placements/create/qualify_application/QualifyPlacementApplicationTestWebRequest.ts"
+			],
+			[
+				"parse_email_track",
+				"functions/src/modern/core/usecases/campaigns/process_email_tracking_event/process_email_tracking_event.ts"
+			],
+			[
+				"GmaillTra",
+				"functions/src/modern/devices/email_tracking/gmail_tracking/GmailTrackingService.ts"
+			],
+			[
+				"execute",
+				"functions/src/modern/background_tasks/execute_campaigns/ExecuteCampaignsTask.ts"
+			],
+			[
+				"parse_email_trackin",
+				"functions/src/modern/core/usecases/campaigns/process_email_tracking_event/process_email_tracking_event.ts"
+			],
+			[
+				"GmaiLTrac",
+				"functions/src/modern/controllers/http/web/webhooks/gmail/email_tracking/GmailTrackingWebhookController.ts"
+			],
+			[
+				"signupWeb",
+				"functions/src/modern/controllers/http/web/signup/SignupWebController.ts"
+			],
+			[
+				"GmailTrack",
+				"functions/src/modern/controllers/http/web/webhooks/gmail/email_tracking/GmailTrackingWebhookController.ts"
+			],
+			[
+				"gmailtr",
+				"functions/src/modern/devices/email_tracking/gmail_tracking/GmailTrackingService.ts"
+			],
+			[
+				"pac",
+				"functions/package.json"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 305.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 592.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"copilot.conversation.code_block_index":
+		{
+		},
+		"copilot.conversation.conversation_entries":
+		[
+		],
+		"copilot.conversation.conversation_id": "",
+		"copilot.conversation.follow_up": "",
+		"copilot.conversation.is_visible": false,
+		"copilot.conversation.is_waiting_conversation": false,
+		"copilot.conversation.last_active_view_id": 213,
+		"copilot.conversation.original_layout": null,
+		"copilot.conversation.reference_block_state":
+		{
+		},
+		"copilot.conversation.suggested_title": "",
+		"copilot.copilotignore.patterns":
+		{
+		},
+		"lsp_show_inlay_hints": true
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 413.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
